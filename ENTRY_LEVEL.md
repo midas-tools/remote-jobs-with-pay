@@ -1,11 +1,13 @@
 # Entry-level jobs in the United States
 
-New in the last seven days: 1,292 open, 120 of the newest below, at most four per company. Updated 2026-12-27 16:35 UTC. [Back to remote jobs](README.md)
+New in the last seven days: 1,314 open, 120 of the newest below, at most four per company. Updated 2026-12-27 21:35 UTC. [Back to remote jobs](README.md)
 
-Search all 662,329 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
+Search all 669,056 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
 
 | Job | Company | Pay | Place | Posted |
 |---|---|---|---|---|
+| [Entry Level Marketing Representative](https://midas-tools.pages.dev/job/0mv3r6gkqx7/) | Southern National Roofing | $650 – $1,350 a week | York, PA, United States | 12-27 |
+| [Entry Level Sales Representative](https://midas-tools.pages.dev/job/0odn49okyuj/) | Southern National Roofing | $40k – $70k a year | York, PA, United States | 12-27 |
 | [Customer Service Representative](https://midas-tools.pages.dev/job/1w7u9oddxzd/) | Sam's Furniture | not published | Springdale, AR, United States | 12-26 |
 | [Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles](https://midas-tools.pages.dev/job/1kj3hjv4k5s/) | Varda Space Industries | $109.1k – $152.7k a year | El Segundo, California, United States | 12-26 |
 | [Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles](https://midas-tools.pages.dev/job/1i1zaec4vj9/) | Varda Space Industries | $105k – $152.7k a year | El Segundo, California, United States | 12-26 |
@@ -53,8 +55,8 @@ Search all 662,329 open jobs, with filters for pay, date, place and level: **[mi
 | [Certified Nursing Assistant CNA](https://midas-tools.pages.dev/job/043hswq6k7g/) | Cassia | $22.6 – $24.96 an hour | Plymouth, MN, United States | 12-24 |
 | [Registered Nurse RN Assisted Living](https://midas-tools.pages.dev/job/0826ef1kwzt/) | Cassia | $30.51 – $41.01 an hour | Apple Valley, MN, United States | 12-24 |
 | [Custodian](https://midas-tools.pages.dev/job/1u5y34z8pk7/) | Cassia | not published | Clive, IA, United States | 12-24 |
-| [Space Flight Software Engineer II, Re-Entry Vehicles](https://midas-tools.pages.dev/job/0esysjhhxt0/) | Varda Space Industries | $144k – $184k a year | El Segundo, California, United States | 12-24 |
 | [Mobile Health Technician](https://midas-tools.pages.dev/job/0jnscb32t9r/) | BodySpec | not published | Seattle, WA, United States | 12-24 |
+| [Space Flight Software Engineer II, Re-Entry Vehicles](https://midas-tools.pages.dev/job/0esysjhhxt0/) | Varda Space Industries | $144k – $184k a year | El Segundo, California, United States | 12-24 |
 | [Warehouse Associate](https://midas-tools.pages.dev/job/1xjkxd7asoi/) | IntelliPro Group Inc. | not published | Dallas, TX, United States | 12-24 |
 | [Budtender Part Time (R. Greenleaf) - Hobbs](https://midas-tools.pages.dev/job/1tggw805psx/) | Vireo Health | not published | Hobbs, NM, United States | 12-24 |
 | [Automotive Service Cashier / Receptionist](https://midas-tools.pages.dev/job/0rifjgo4quq/) | DARCARS Automotive Group | not published | Silver Spring, MD, United States | 12-24 |
@@ -71,6 +73,7 @@ Search all 662,329 open jobs, with filters for pay, date, place and level: **[mi
 | [Retail Sales Associate - Millbrae](https://midas-tools.pages.dev/job/0rdtwvzentv/) | Pet Food Express | $18.3 – $19.3 an hour | Millbrae, CA, United States | 12-24 |
 | [Rehab Chiropractor - Outpatient Orthopedic Rehab](https://midas-tools.pages.dev/job/0ysl2k7kizf/) | CJ Physical Therapy & Pilates | not published | Portsmouth, NH, United States | 12-24 |
 | [Freelance Court Interpreter](https://midas-tools.pages.dev/job/1jjon1v6me4/) | CETRA Language Solutions | not published | Harrisburg, PA, United States | 12-24 |
+| [Blow Molder - Entry Level](https://midas-tools.pages.dev/job/1oav29h8sz4/) | Catania-Spagna Corp | $23 – $25 an hour | Ayer, MA, United States | 12-24 |
 | [Direct Support Professional (DSP)](https://midas-tools.pages.dev/job/1vv9nrm6py0/) | Community Access Services | $21.75 – $22.75 an hour | Portland, OR, United States | 12-24 |
 | [Entry Level Assembly](https://midas-tools.pages.dev/job/1ot43ok6b1f/) | WSB Solutions | not published | Point Pleasant, WV, United States | 12-24 |
 | [Business Development Specialist - Mandarin](https://midas-tools.pages.dev/job/1t1vsr71v09/) | HungryPanda | not published | New York City, NY, United States | 12-24 |
@@ -119,13 +122,10 @@ Search all 662,329 open jobs, with filters for pay, date, place and level: **[mi
 | [Entry-Level Automotive Parts Associate (2nd Shift)](https://midas-tools.pages.dev/job/1j02fuxdumj/) | Carvana | not published | Greenfield, IN | 12-23 |
 | [Medical Assistant](https://midas-tools.pages.dev/job/0q1qizn5bj3/) | Mindify Wellness And Care | $22 – $27 an hour | Belleville, NJ, United States | 12-23 |
 | [Budtender - Willowbrook](https://midas-tools.pages.dev/job/0i7hb2u4e9n/) | Mint Cannabis | not published | Willowbrook, IL, United States | 12-23 |
-| [Registered Nurse (RN) Full-Time Days (6am - 6pm)](https://midas-tools.pages.dev/job/0zjc6czdbjv/) | Perimeter Healthcare | not published | Forrest City, AR, United States | 12-23 |
 | [Biology Tutor](https://midas-tools.pages.dev/job/01xmywbioxe/) | PRACTICE | $27 – $30 an hour | Staten Island, NY, United States | 12-23 |
 | [Bilingual Earth Science Tutor Tutor Bilingüe](https://midas-tools.pages.dev/job/1wr058r1vwf/) | PRACTICE | $27 – $30 an hour | Brooklyn, NY, United States | 12-23 |
 | [Bilingual Spanish Biology Tutor Tutor Bilingüe](https://midas-tools.pages.dev/job/0gcv66ha73f/) | PRACTICE | $27 – $30 an hour | Brooklyn, NY, United States | 12-23 |
-| [Junior Sous Chef - Banquets](https://midas-tools.pages.dev/job/0hlez7f7lne/) | Mr C Coconut Grove | not published | Miami, FL, United States | 12-23 |
-| [Underwriting Associate (Entry Level)](https://midas-tools.pages.dev/job/13z2jml2ojx/) | Berkshire Hathaway Direct Insurance Com… | not published | Pittston, PA, United States | 12-23 |
-| [Civil Design Engineer](https://midas-tools.pages.dev/job/0cc94nhjex9/) | Tait & Associates, Inc. | $60k – $80k a year | Santa Ana, CA, United States | 12-23 |
+| [Registered Nurse (RN) Full-Time Days (6am - 6pm)](https://midas-tools.pages.dev/job/0zjc6czdbjv/) | Perimeter Healthcare | not published | Forrest City, AR, United States | 12-23 |
 
 ## Where the jobs come from
 

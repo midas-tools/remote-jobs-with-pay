@@ -1,10 +1,10 @@
 # Remote jobs that say what they pay
 
-New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2026-12-27 16:35 UTC.
+New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2026-12-27 21:35 UTC.
 
-Search all 662,329 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
+Search all 669,056 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
 
-- This page: remote jobs with published pay, new in the last two weeks (4,491 open, 160 of the newest below, at most four per company)
+- This page: remote jobs with published pay, new in the last two weeks (4,507 open, 160 of the newest below, at most four per company)
 - [Entry-level jobs in the United States](ENTRY_LEVEL.md), new this week
 - [Internships](INTERNSHIPS.md), new this month
 
@@ -12,6 +12,8 @@ Search all 662,329 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Senior Cloud Platform Engineer - Control Plane](https://midas-tools.pages.dev/job/1mbzpfne70c/) | ClickHouse | $150k – $240k a year | 12-27 |
+| [Founding Software Engineer](https://midas-tools.pages.dev/job/0wuaiahi792/) | Neuroscale | $150k – $200k a year | 12-27 |
 | [Manager of Security Operations](https://midas-tools.pages.dev/job/1upv2qfkwu8/) | Cyber 429 | $95k – $105k a year | 12-27 |
 | [Computational and Experimental Scientist](https://midas-tools.pages.dev/job/16p9i9t52vq/) | Clera | $3,000 – $5,000 a month | 12-26 |
 | [Research Engineer, AI Evals](https://midas-tools.pages.dev/job/16zsleo720c/) | Clera | $180k – $350k a year | 12-26 |
@@ -54,7 +56,6 @@ Search all 662,329 open jobs, with filters for pay, date, place and level: **[mi
 | [Specialist Physicians - Clinical AI Evaluation Global LATAM Remote](https://midas-tools.pages.dev/job/0aq5513hk6d/) | Volga Partners | $40 – $45 an hour | 12-24 |
 | [Software Engineer, Infrastructure & Tooling](https://midas-tools.pages.dev/job/11ld9a3m0op/) | Tailscale | $163k – $204k a year | 12-24 |
 | [Specialist Physicians - Clinical AI Evaluation Global Remote](https://midas-tools.pages.dev/job/172q4ai7slz/) | Volga Partners | $25 – $35 an hour | 12-24 |
-| [Internal Medicine & Pediatricians - Clinical AI Evaluation Global LATAM Remote](https://midas-tools.pages.dev/job/1jp4eey4orj/) | Volga Partners | $20 – $25 an hour | 12-24 |
 
 ## Product and design
 
@@ -103,7 +104,6 @@ Search all 662,329 open jobs, with filters for pay, date, place and level: **[mi
 | [Enterprise Account Executive US Central (Remote US Central)](https://midas-tools.pages.dev/job/0azbdilhxof/) | N8n | $220.5k – $258k a year | 12-24 |
 | [Account Manager - EMEA](https://midas-tools.pages.dev/job/1j1je38e86i/) | WeTravel | $42.5k a year | 12-24 |
 | [Account Executive, Commercial (Pacific Time Zone)](https://midas-tools.pages.dev/job/1ti97orbuu9/) | Airwallex | $186k – $268k a year | 12-24 |
-| [Senior Sales Development Representative - Southeast](https://midas-tools.pages.dev/job/1y82m3005k8/) | Dropzone AI | $30k – $95k a year | 12-24 |
 
 ## Customer support and success
 
@@ -132,6 +132,8 @@ Search all 662,329 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Senior Staff Attorney/Senior Counsel](https://midas-tools.pages.dev/job/1lh9kh8b94g/) | UC Law SF | $92.4k – $110k a year | 12-27 |
+| [Truck Driver Recruiter - CDL Recruiter - Remote 1099 Position](https://midas-tools.pages.dev/job/143hd7iibgv/) | J Rose Logistics | $1,000 – $5,000 a month | 12-27 |
 | [Vice President of Finance, WhyHunger](https://midas-tools.pages.dev/job/0ptlwup62l9/) | Mirkin Solutions - Your People Operatio… | $175k – $195k a year | 12-25 |
 | [Senior Counsel – Lemon Law Litigation (Remote)](https://midas-tools.pages.dev/job/1pm6zw9f1v1/) | Tyson & Mendes LLP | $160k – $190k a year | 12-25 |
 | [Senior Counsel](https://midas-tools.pages.dev/job/0gt9ui553k8/) | Tyson & Mendes LLP | $160k – $190k a year | 12-25 |
@@ -200,8 +202,6 @@ Search all 662,329 open jobs, with filters for pay, date, place and level: **[mi
 | [Deployment Strategist](https://midas-tools.pages.dev/job/1c83bg0jkqs/) | Harness | $135k – $169k a year | 12-24 |
 | [Business Reporter](https://midas-tools.pages.dev/job/0620t8sg65m/) | More Perfect Union | $100k a year | 12-24 |
 | [Corporate Pro Bono Specialist (Part-time, Temporary)](https://midas-tools.pages.dev/job/1pmcx8w0ynz/) | Taproot Foundation | $45 an hour | 12-24 |
-| [Senior Project Manager](https://midas-tools.pages.dev/job/02m53g0lhpm/) | Terra-Gen Operating Company LLC | $180k – $215k a year | 12-24 |
-| [Sr. Consultant - Smart Buildings](https://midas-tools.pages.dev/job/1c23nrecesq/) | CannonDesign | $94.2k – $117.8k a year | 12-24 |
 
 ## Where the jobs come from
 
