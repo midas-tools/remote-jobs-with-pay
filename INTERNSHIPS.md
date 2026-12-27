@@ -1,12 +1,17 @@
 # Internships
 
-New in the last 30 days: 4,881 open, 120 of the newest below, at most four per company. Updated 2026-12-27 07:53 UTC. [Back to remote jobs](README.md)
+New in the last 30 days: 4,921 open, 120 of the newest below, at most four per company. Updated 2026-12-27 16:35 UTC. [Back to remote jobs](README.md)
 
-Search all 655,333 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
+Search all 662,329 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
 
 | Job | Company | Pay | Place | Posted |
 |---|---|---|---|---|
+| [Engineering Intern](https://midas-tools.pages.dev/job/1wnfwsx6av1/) | CLEAR - Corporate | not published | New York, NY, United States | 12-27 |
+| [Product Intern, C1](https://midas-tools.pages.dev/job/1ag0xdeh77w/) | CLEAR - Corporate | not published | New York, New York, United States | 12-27 |
+| [Product Intern, Travel](https://midas-tools.pages.dev/job/0pz1fui8vfw/) | CLEAR - Corporate | not published | New York, New York, United States | 12-27 |
+| [Brand Protection & Security Intelligence Intern](https://midas-tools.pages.dev/job/1z0xyvz7o15/) | CLEAR - Corporate | not published | New York, New York, United States | 12-27 |
 | [Summer Biotechnology Internship 2027](https://midas-tools.pages.dev/job/0ni9zapculp/) | Cresilon, Inc. | not published | Brooklyn, NY, United States | 12-26 |
+| [Retail Sales Associate - San Marcos](https://midas-tools.pages.dev/job/01vx7t68zvh/) | The Soccer Factory | not published | San Marcos, TX, United States | 12-26 |
 | [Part-Time Sales Position - HARRISBURG Costco](https://midas-tools.pages.dev/job/0vb1c50gu7k/) | Direct Demo LLC | $22 – $24 an hour | HARRISBURG, PA, United States | 12-26 |
 | [Part-Time Sales Position - HAZLET Costco](https://midas-tools.pages.dev/job/11f199u46os/) | Direct Demo LLC | $22 – $24 an hour | HAZLET, NJ, United States | 12-26 |
 | [Youth Program Assistant](https://midas-tools.pages.dev/job/004vf1m8imw/) | THE BLACK COLLABORATIVE INC C/O RACIAL… | not published | Cincinnati, OH, United States | 12-26 |
@@ -18,7 +23,7 @@ Search all 655,333 open jobs, with filters for pay, date, place and level: **[mi
 | [Product Applications Engineer Intern (Custom Silicon)](https://midas-tools.pages.dev/job/18o2td316rs/) | Astera Labs Early Career - North Americ… | not published | San Jose, CA | 12-25 |
 | [AI Engineering Intern](https://midas-tools.pages.dev/job/18fgsbg39i0/) | Clera | €20k – €30k a year | Munich | 12-25 |
 | [Data Analyst Internship](https://midas-tools.pages.dev/job/0pzahru0asr/) | ConnectPrep | not published | Washington, DC, United States | 12-25 |
-| [Operations Analyst - Internship](https://midas-tools.pages.dev/job/0f12jn074uh/) | Helical | not published | London, England, United Kingdom | 12-25 |
+| [Operations Analyst - Internship](https://midas-tools.pages.dev/job/0f12jn074uh/) | Helical | not published | Luxembourg | 12-25 |
 | [Sales Admin (Intern)](https://midas-tools.pages.dev/job/0kq5imui60t/) | Fictiv | not published | Guangzhou, China Office | 12-25 |
 | [Program Coordinator (Intern)](https://midas-tools.pages.dev/job/1lz3le19l7u/) | Fictiv | not published | Guangzhou, China Office | 12-25 |
 | [Backend Engineering Intern - Golang/Java](https://midas-tools.pages.dev/job/0b40uza29ku/) | Bybit | not published | Hong Kong SAR | 12-25 |
@@ -32,7 +37,6 @@ Search all 655,333 open jobs, with filters for pay, date, place and level: **[mi
 | [Housing Legal Internship, Summer 2027- CAMBA Legal Services (CLS)](https://midas-tools.pages.dev/job/0szqyoc0psa/) | CAMBA | not published | Brooklyn, NY, United States | 12-24 |
 | [Part-Time Sales Position - HOMESTEAD Costco](https://midas-tools.pages.dev/job/1esu5mr1pms/) | Direct Demo LLC | not published | HOMESTEAD, PA, United States | 12-24 |
 | [Part-Time Sales Position - KING OF PRUSSIA Costco](https://midas-tools.pages.dev/job/0x33apjhaai/) | Direct Demo LLC | not published | KING OF PRUSSIA, PA, United States | 12-24 |
-| [Legal Intern](https://midas-tools.pages.dev/job/036qzgzddk3/) | Law Offices of Sabrina Li | not published | Dallas, TX, United States | 12-24 |
 | [Legal Summer Intern](https://midas-tools.pages.dev/job/1pp8il24xft/) | NYPL | not published | New York, Stephen A. Schwarzman Building | not given |
 | [Newcastle Technology Degree Apprenticeship 2027-2028 — Project Management/IT Co…](https://midas-tools.pages.dev/job/1qx766sjmql/) | Accenture | £26.3k a year | Newcastle, United Kingdom | not given |
 | [Newcastle Technology Degree Apprenticeship 2027-2028: Software Engineering Spec…](https://midas-tools.pages.dev/job/1lgj7a1137j/) | Accenture | £26.3k a year | Newcastle, United Kingdom | not given |
@@ -51,14 +55,14 @@ Search all 655,333 open jobs, with filters for pay, date, place and level: **[mi
 | [Store and Spa Trainee Manager](https://midas-tools.pages.dev/job/00nd6l543ag/) | Lush | £28.2k a year | London, London Covent Garden | not given |
 | [Communications Intern](https://midas-tools.pages.dev/job/11gf1hie7qy/) | Multiplier Project | $18.4 an hour | San Francisco, California, Remote | not given |
 | [UOL Communications and Design Intern](https://midas-tools.pages.dev/job/1bef6wec6vb/) | Multiplier Project | $20 – $30 an hour | San Francisco, California, Remote | not given |
-| [Civil Engineering Intern – Aviation](https://midas-tools.pages.dev/job/0itjicp9s8x/) | Trilongroup | not published | Wilmington, North Carolina, Wilmington,… | not given |
-| [Internship - Land Development](https://midas-tools.pages.dev/job/0dwqsjxmcxp/) | Trilongroup | $25 an hour | Hartford, Connecticut, Hartford, CT | not given |
-| [Intern-Summer 2027](https://midas-tools.pages.dev/job/00l6clx9ik1/) | Trilongroup | not published | Rockford, Illinois, Rockford, IL | not given |
-| [Geotechnical Engineering Intern - Summer 2027](https://midas-tools.pages.dev/job/1rcbpt935jj/) | Trilongroup | $20 – $22 an hour | Canton, Michigan, Canton, MI | not given |
 | [Tax Trainee - 2027 Intake](https://midas-tools.pages.dev/job/15s05r7a1ry/) | Gtci | not published | St Helier, Jersey | not given |
 | [Audit Trainee - 2027 intake](https://midas-tools.pages.dev/job/0jknuwp8ygy/) | Gtci | not published | St Peters Port, Guernsey | not given |
 | [Recovery & Reorganisation Trainee - 2027 Intake](https://midas-tools.pages.dev/job/11jdqdl4bvz/) | Gtci | not published | St Helier, Jersey | not given |
 | [Business Advisory Trainee - 2027 Intake](https://midas-tools.pages.dev/job/1wdyy9say8y/) | Gtci | not published | St Helier, Jersey | not given |
+| [Civil Engineering Intern – Aviation](https://midas-tools.pages.dev/job/0itjicp9s8x/) | Trilongroup | not published | Wilmington, North Carolina, Wilmington,… | not given |
+| [Internship - Land Development](https://midas-tools.pages.dev/job/0dwqsjxmcxp/) | Trilongroup | $25 an hour | Hartford, Connecticut, Hartford, CT | not given |
+| [Intern-Summer 2027](https://midas-tools.pages.dev/job/00l6clx9ik1/) | Trilongroup | not published | Rockford, Illinois, Rockford, IL | not given |
+| [Geotechnical Engineering Intern - Summer 2027](https://midas-tools.pages.dev/job/1rcbpt935jj/) | Trilongroup | $20 – $22 an hour | Canton, Michigan, Canton, MI | not given |
 | [SOC Intern](https://midas-tools.pages.dev/job/1z0vaphhmsh/) | NCC Group | not published | Rijswijk, South Holland, NLD Rijswijk | not given |
 | [Apprenticeship Progress and Skills Coach](https://midas-tools.pages.dev/job/13kf88diuz3/) | Bath College | £28.2k – £36.1k a year | Bath, Somerset, Dual Campus | not given |
 | [Jersey Legal Trainee 2027](https://midas-tools.pages.dev/job/0ruh32l0kur/) | Bedell Cristin | not published | St Helier, Jersey | not given |
@@ -89,11 +93,12 @@ Search all 655,333 open jobs, with filters for pay, date, place and level: **[mi
 | [Developer Internship](https://midas-tools.pages.dev/job/05dc6rhj1yh/) | Stevens Capital Management LP | not published | Radnor, PA | not given |
 | [Quantitative Research Analyst Internship](https://midas-tools.pages.dev/job/05bpz72j7eh/) | Stevens Capital Management LP | not published | Radnor, PA | not given |
 | [Quantitative Research Analyst Internship](https://midas-tools.pages.dev/job/1e7od1i53la/) | SCM | not published | Radnor, PA | not given |
+| [Legal Intern](https://midas-tools.pages.dev/job/036qzgzddk3/) | Law Offices of Sabrina Li | not published | Dallas, TX, United States | 12-24 |
 | [Live Chat Representative](https://midas-tools.pages.dev/job/1ocr270k9rf/) | Titan Facility Services | $57.5k – $65.5k a year | Los Angeles, CA, United States | 12-24 |
 | [Digital Learning Multimedia Internship](https://midas-tools.pages.dev/job/10aemvx1w8j/) | Mt. Cuba Center | $17 – $20 an hour | Hockessin, DE, United States | 12-24 |
 | [Municipal Internship – Summer 2027](https://midas-tools.pages.dev/job/0xjz32dl8jo/) | Clark Dietz Inc | $20 – $26 an hour | Wausau, WI, United States | 12-24 |
 | [Markets Route Driver](https://midas-tools.pages.dev/job/0bbrwcw4cik/) | Mahaska | not published | Oskaloosa, IA, United States | 12-24 |
-| [Bilingual Legal Intern (Mandarin)](https://midas-tools.pages.dev/job/0tos0345fkf/) | Law Offices of Sabrina Li | not published | Pasadena, CA, United States | 12-24 |
+| [Bilingual Legal Intern (Mandarin)](https://midas-tools.pages.dev/job/0tos0345fkf/) | Law Offices of Sabrina Li | not published | Dallas, TX, United States | 12-24 |
 | [Operations Manager Intern](https://midas-tools.pages.dev/job/07uawualo0q/) | Budget Rent a Car of Atlanta | not published | Marietta, GA, United States | 12-24 |
 | [Quantitative Researcher Intern](https://midas-tools.pages.dev/job/1ly676w3obe/) | Point72 | not published | Singapore | 12-24 |
 | [Teens Make Health Happen Marketing & Communications Internship](https://midas-tools.pages.dev/job/12cij103623/) | HealthCorps | not published | Egg Harbor Township, NJ, United States | 12-24 |
@@ -106,8 +111,8 @@ Search all 655,333 open jobs, with filters for pay, date, place and level: **[mi
 | [Electrical Intern](https://midas-tools.pages.dev/job/10om2ttguzt/) | Vista Projects Limited | not published | Calgary, Alberta, Canada | 12-24 |
 | [Intern - QA & Support](https://midas-tools.pages.dev/job/1voz7h22viw/) | Kensington | not published | Toronto, ON, Canada | 12-24 |
 | [Arboriculture Internship](https://midas-tools.pages.dev/job/01dp29ca2bd/) | Mt. Cuba Center | not published | Hockessin, DE, United States | 12-24 |
-| [Operations Intern](https://midas-tools.pages.dev/job/1eqgo6395ko/) | Fuse Energy | not published | London, England, United Kingdom | 12-24 |
 | [AI R&D (Intern)](https://midas-tools.pages.dev/job/03rm2o5cww0/) | Lemrock | not published | Paris | 12-24 |
+| [Operations Intern](https://midas-tools.pages.dev/job/1eqgo6395ko/) | Fuse Energy | not published | London, England, United Kingdom | 12-24 |
 | [INTERN INTER SHOP GLOBAL](https://midas-tools.pages.dev/job/04s0yn90qn4/) | Inter Carreiras | not published | Belo Horizonte, MG | 12-24 |
 | [Cruise Ship Art Sales Associate-Auctioneer Apprenticeship UK applicants](https://midas-tools.pages.dev/job/0czys1387vd/) | Park West Gallery | $50k – $300k a year | Birmingham, United Kingdom | 12-24 |
 | [Cruise Ship Art Sales Associate-Auctioneer Apprenticeship CA applicants](https://midas-tools.pages.dev/job/1h2qfce7xo9/) | Park West Gallery | $50k – $80k a year | Vancouver, BC, Canada | 12-24 |
@@ -121,11 +126,6 @@ Search all 655,333 open jobs, with filters for pay, date, place and level: **[mi
 | [Talent Acquisition & Employer Branding Intern](https://midas-tools.pages.dev/job/0f7gv3o8ds1/) | StraitsX | not published | Jakarta, Jakarta, Indonesia | 12-24 |
 | [Product Management Intern](https://midas-tools.pages.dev/job/0ty46yvawfc/) | Rubrik Job Board | not published | Bangalore | 12-24 |
 | [Accounting & Admin Intern](https://midas-tools.pages.dev/job/099c1cdco9k/) | OptiSigns Inc. | not published | Ho Chi Minh City, Ho Chi Minh, Vietnam | 12-24 |
-| [Plumbing Service Apprentice](https://midas-tools.pages.dev/job/098uwlwgyv0/) | Intermountain Home Services LLC | $25 – $30 an hour | Salt Lake City, UT, United States | 12-24 |
-| [R&D, Summer Intern (2027) - US (On-Site)](https://midas-tools.pages.dev/job/005mbub45fn/) | CLO Virtual Fashion | not published | United States | 12-24 |
-| [Apprentice Automotive Service Technician/Mechanic](https://midas-tools.pages.dev/job/0uqkjzrf6q0/) | Swickard Palmer, LLC d/b/a Buick GMC of… | $20 – $25 an hour | Palmer, AK, United States | 12-24 |
-| [Apprentice - Talent Acquisition (Night Shift)](https://midas-tools.pages.dev/job/0zb8bythgph/) | Innovaccer Analytics | not published | Noida, Uttar Pradesh, India | 12-24 |
-| [2027 Intern, Business Transformation, Corporate Finance](https://midas-tools.pages.dev/job/1b2c8d2hwjq/) | FTI Consulting | not published | Johannesburg, South Africa | 12-24 |
 
 ## Where the jobs come from
 

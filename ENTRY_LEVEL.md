@@ -1,8 +1,8 @@
 # Entry-level jobs in the United States
 
-New in the last seven days: 1,286 open, 120 of the newest below, at most four per company. Updated 2026-12-27 07:53 UTC. [Back to remote jobs](README.md)
+New in the last seven days: 1,292 open, 120 of the newest below, at most four per company. Updated 2026-12-27 16:35 UTC. [Back to remote jobs](README.md)
 
-Search all 655,333 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
+Search all 662,329 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
 
 | Job | Company | Pay | Place | Posted |
 |---|---|---|---|---|

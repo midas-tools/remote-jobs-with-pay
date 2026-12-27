@@ -1,10 +1,10 @@
 # Remote jobs that say what they pay
 
-New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2026-12-27 07:53 UTC.
+New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2026-12-27 16:35 UTC.
 
-Search all 655,333 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
+Search all 662,329 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
 
-- This page: remote jobs with published pay, new in the last two weeks (4,475 open, 160 of the newest below, at most four per company)
+- This page: remote jobs with published pay, new in the last two weeks (4,491 open, 160 of the newest below, at most four per company)
 - [Entry-level jobs in the United States](ENTRY_LEVEL.md), new this week
 - [Internships](INTERNSHIPS.md), new this month
 
@@ -12,6 +12,7 @@ Search all 655,333 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Manager of Security Operations](https://midas-tools.pages.dev/job/1upv2qfkwu8/) | Cyber 429 | $95k – $105k a year | 12-27 |
 | [Computational and Experimental Scientist](https://midas-tools.pages.dev/job/16p9i9t52vq/) | Clera | $3,000 – $5,000 a month | 12-26 |
 | [Research Engineer, AI Evals](https://midas-tools.pages.dev/job/16zsleo720c/) | Clera | $180k – $350k a year | 12-26 |
 | [Founding Engineer](https://midas-tools.pages.dev/job/0nxxq9tf23w/) | Clera | $156k – $182k a year | 12-25 |
@@ -54,7 +55,6 @@ Search all 655,333 open jobs, with filters for pay, date, place and level: **[mi
 | [Software Engineer, Infrastructure & Tooling](https://midas-tools.pages.dev/job/11ld9a3m0op/) | Tailscale | $163k – $204k a year | 12-24 |
 | [Specialist Physicians - Clinical AI Evaluation Global Remote](https://midas-tools.pages.dev/job/172q4ai7slz/) | Volga Partners | $25 – $35 an hour | 12-24 |
 | [Internal Medicine & Pediatricians - Clinical AI Evaluation Global LATAM Remote](https://midas-tools.pages.dev/job/1jp4eey4orj/) | Volga Partners | $20 – $25 an hour | 12-24 |
-| [Internal Medicine & Pediatricians - Clinical AI Evaluation Global Remote](https://midas-tools.pages.dev/job/1ana6uw22nr/) | Volga Partners | $20 – $25 an hour | 12-24 |
 
 ## Product and design
 
@@ -79,7 +79,7 @@ Search all 655,333 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
-| [NetSuite Account Manager](https://midas-tools.pages.dev/job/1fby8shbg5o/) | Cumula 3 Group | $90k – $160k a year | 12-26 |
+| [NetSuite Account Manager](https://midas-tools.pages.dev/job/1fby8shbg5o/) | Cumula 3 Group | $90k – $160k a year | 12-27 |
 | [Account Executive - Remote](https://midas-tools.pages.dev/job/15uqxcv91na/) | FIXD Automotive | $100k – $120k a year | 12-25 |
 | [Copywriter](https://midas-tools.pages.dev/job/0kh4tsrm4l3/) | Pavone Group | $75k – $80k a year | 12-25 |
 | [Strategic Growth Manager (Account Executive)](https://midas-tools.pages.dev/job/1rm57kh0ovi/) | Savvy | $200k – $285k a year | 12-25 |
@@ -147,6 +147,7 @@ Search all 655,333 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Registrar Operations Specialist](https://midas-tools.pages.dev/job/0n1t6boi7fx/) | Cotulla Education | $25 – $32 an hour | 12-27 |
 | [Founding Marketer (USA)](https://midas-tools.pages.dev/job/04i5930blti/) | Pear VC | $80k – $175k a year | 12-26 |
 | [Territory Manager (Eastern Washington)](https://midas-tools.pages.dev/job/12ast9r1aqd/) | Halter | $140k – $165k a year | 12-26 |
 | [Chief of Staff to the CEO](https://midas-tools.pages.dev/job/1rmvfkv0zvq/) | Clera | $150k – $225k a year | 12-26 |
@@ -201,7 +202,6 @@ Search all 655,333 open jobs, with filters for pay, date, place and level: **[mi
 | [Corporate Pro Bono Specialist (Part-time, Temporary)](https://midas-tools.pages.dev/job/1pmcx8w0ynz/) | Taproot Foundation | $45 an hour | 12-24 |
 | [Senior Project Manager](https://midas-tools.pages.dev/job/02m53g0lhpm/) | Terra-Gen Operating Company LLC | $180k – $215k a year | 12-24 |
 | [Sr. Consultant - Smart Buildings](https://midas-tools.pages.dev/job/1c23nrecesq/) | CannonDesign | $94.2k – $117.8k a year | 12-24 |
-| [Creative Generalist](https://midas-tools.pages.dev/job/1gl7rtk43ti/) | Vizcom | $120k – $180k a year | 12-24 |
 
 ## Where the jobs come from
 
