@@ -1,6 +1,6 @@
 # Remote jobs that say what they pay
 
-New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2026-12-27 07:51 UTC.
+New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2026-12-27 07:53 UTC.
 
 Search all 655,333 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
 

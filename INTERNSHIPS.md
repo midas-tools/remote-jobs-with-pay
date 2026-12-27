@@ -1,6 +1,6 @@
 # Internships
 
-New in the last 30 days: 4,881 open, 120 of the newest below, at most four per company. Updated 2026-12-27 07:51 UTC. [Back to remote jobs](README.md)
+New in the last 30 days: 4,881 open, 120 of the newest below, at most four per company. Updated 2026-12-27 07:53 UTC. [Back to remote jobs](README.md)
 
 Search all 655,333 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
 
