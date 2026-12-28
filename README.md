@@ -1,10 +1,10 @@
 # Remote jobs that say what they pay
 
-New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2026-12-27 21:35 UTC.
+New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2026-12-28 08:48 UTC.
 
-Search all 669,056 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
+Search all 641,909 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
 
-- This page: remote jobs with published pay, new in the last two weeks (4,507 open, 160 of the newest below, at most four per company)
+- This page: remote jobs with published pay, new in the last two weeks (4,229 open, 160 of the newest below, at most four per company)
 - [Entry-level jobs in the United States](ENTRY_LEVEL.md), new this week
 - [Internships](INTERNSHIPS.md), new this month
 
@@ -12,12 +12,10 @@ Search all 669,056 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Technical Recruiter - Engineering](https://midas-tools.pages.dev/job/1pz8iekaokz/) | TRM Labs | $130k – $170k a year | 12-27 |
 | [Senior Cloud Platform Engineer - Control Plane](https://midas-tools.pages.dev/job/1mbzpfne70c/) | ClickHouse | $150k – $240k a year | 12-27 |
 | [Founding Software Engineer](https://midas-tools.pages.dev/job/0wuaiahi792/) | Neuroscale | $150k – $200k a year | 12-27 |
 | [Manager of Security Operations](https://midas-tools.pages.dev/job/1upv2qfkwu8/) | Cyber 429 | $95k – $105k a year | 12-27 |
-| [Computational and Experimental Scientist](https://midas-tools.pages.dev/job/16p9i9t52vq/) | Clera | $3,000 – $5,000 a month | 12-26 |
-| [Research Engineer, AI Evals](https://midas-tools.pages.dev/job/16zsleo720c/) | Clera | $180k – $350k a year | 12-26 |
-| [Founding Engineer](https://midas-tools.pages.dev/job/0nxxq9tf23w/) | Clera | $156k – $182k a year | 12-25 |
 | [Senior Serdes Characterization & Post-Silicon Validation Engineer](https://midas-tools.pages.dev/job/00d2tfm783a/) | K2 Space | $170k – $250k a year | 12-24 |
 | [Senior RF/mmWave Post-Silicon Validation Engineer](https://midas-tools.pages.dev/job/1x9xvyzk5ds/) | K2 Space | $170k – $250k a year | 12-24 |
 | [Senior Post-Silicon Validation Engineer](https://midas-tools.pages.dev/job/0gv4tom7q3x/) | K2 Space | $170k – $250k a year | 12-24 |
@@ -26,9 +24,6 @@ Search all 669,056 open jobs, with filters for pay, date, place and level: **[mi
 | [Senior Software QA Tester - Contingent](https://midas-tools.pages.dev/job/17ewq7g2s5u/) | Aretum | $110k – $125k a year | 12-24 |
 | [AI Applied Engineer](https://midas-tools.pages.dev/job/1guvzocel82/) | Harness | $170k – $200k a year | 12-24 |
 | [Senior QA Engineer(BI focus)](https://midas-tools.pages.dev/job/0asvfmi5ckn/) | Newfire Global | $103.9k – $145.7k a year | not given |
-| [Electrical Engineer (PE)-Remote](https://midas-tools.pages.dev/job/0xrboo9g93j/) | Trilongroup | $150k – $180k a year | not given |
-| [Regional Lead – Rail Engineer](https://midas-tools.pages.dev/job/1sa8eo6jzzn/) | Trilongroup | $140k – $200k a year | not given |
-| [Project Engineer (Rail Project Engineer)](https://midas-tools.pages.dev/job/0nnu1hg1um7/) | Trilongroup | $100k – $140k a year | not given |
 | [Forward Deployed Engineer](https://midas-tools.pages.dev/job/093cvo84e9q/) | Intermedia | $90k – $150k a year | not given |
 | [Senior Staff Software Engineer](https://midas-tools.pages.dev/job/1jqrcg3hm6j/) | In Tandem | $150k – $200k a year | not given |
 | [Senior Data Engineer](https://midas-tools.pages.dev/job/1liqvgy44sx/) | eSimplicity | $127.3k – $147k a year | 12-24 |
@@ -53,9 +48,7 @@ Search all 669,056 open jobs, with filters for pay, date, place and level: **[mi
 | [Business Data Analyst II, Schools and Nonprofits Programs](https://midas-tools.pages.dev/job/10e1vumc669/) | Cogent Security LLC | $100k – $135k a year | 12-24 |
 | [International Trail Data Contractor, Italy](https://midas-tools.pages.dev/job/16492gp8alw/) | AllTrails | $20 – $25 an hour | 12-24 |
 | [Sr. Automation Engineer](https://midas-tools.pages.dev/job/0ngww4m88ys/) | Samsara | $130.9k – $260k a year | 12-24 |
-| [Specialist Physicians - Clinical AI Evaluation Global LATAM Remote](https://midas-tools.pages.dev/job/0aq5513hk6d/) | Volga Partners | $40 – $45 an hour | 12-24 |
 | [Software Engineer, Infrastructure & Tooling](https://midas-tools.pages.dev/job/11ld9a3m0op/) | Tailscale | $163k – $204k a year | 12-24 |
-| [Specialist Physicians - Clinical AI Evaluation Global Remote](https://midas-tools.pages.dev/job/172q4ai7slz/) | Volga Partners | $25 – $35 an hour | 12-24 |
 
 ## Product and design
 
@@ -75,11 +68,13 @@ Search all 669,056 open jobs, with filters for pay, date, place and level: **[mi
 | [Project Manager EMEA, Production](https://midas-tools.pages.dev/job/1bz6h610q4z/) | Lilt Production | $15 – $18 an hour | 12-24 |
 | [Project Manager, Production, PST working hours](https://midas-tools.pages.dev/job/0m39pxdjay3/) | Lilt Production | $15 – $18 an hour | 12-24 |
 | [Head of Research & Development](https://midas-tools.pages.dev/job/06akxlj1bv7/) | Aegis Ventures | $150k – $250k a year | 12-24 |
+| [Interaction Designer](https://midas-tools.pages.dev/job/0o44zrs4jr8/) | Vizcom | $150k – $190k a year | 12-24 |
 
 ## Sales and marketing
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Senior Salesforce Administrator](https://midas-tools.pages.dev/job/1ahgal5d323/) | NPR | $132.9k – $151.9k a year | 12-27 |
 | [NetSuite Account Manager](https://midas-tools.pages.dev/job/1fby8shbg5o/) | Cumula 3 Group | $90k – $160k a year | 12-27 |
 | [Account Executive - Remote](https://midas-tools.pages.dev/job/15uqxcv91na/) | FIXD Automotive | $100k – $120k a year | 12-25 |
 | [Copywriter](https://midas-tools.pages.dev/job/0kh4tsrm4l3/) | Pavone Group | $75k – $80k a year | 12-25 |
@@ -88,9 +83,9 @@ Search all 669,056 open jobs, with filters for pay, date, place and level: **[mi
 | [Sales Manager](https://midas-tools.pages.dev/job/0iqymsf9l5n/) | 3 Day Blinds (Sales) | $70k – $80k a year | 12-24 |
 | [Account Executive, Asheville (NC) / Charlotte (NC) / Greenville (SC)](https://midas-tools.pages.dev/job/1xuyk2y72ly/) | Maleda Tech | $41 – $51 an hour | 12-24 |
 | [Senior Account Executive, Tampa Bay / FL Central Gulf Coast (FL)](https://midas-tools.pages.dev/job/0vf4txc7ofd/) | Maleda Tech | $45 – $55 an hour | 12-24 |
+| [Sales Enablement Support Specialist](https://midas-tools.pages.dev/job/0uorpwc4ijm/) | Thorne | $28.85 an hour | not given |
 | [Global Director of Sales, North America (Luxury Leisure; East Coast USA & Canad…](https://midas-tools.pages.dev/job/1jth9m9kugf/) | Kempinski | $90k – $120k a year | not given |
 | [Global Director of Sales, North America (MICE)](https://midas-tools.pages.dev/job/0xgtn6h06tv/) | Kempinski | $90k – $120k a year | not given |
-| [Sales Enablement Support Specialist](https://midas-tools.pages.dev/job/0uorpwc4ijm/) | Thorne | $28.85 an hour | not given |
 | [Territory Account Manager - Western U.S.](https://midas-tools.pages.dev/job/0okk1639oei/) | American Excelsior | $85k – $100k a year | not given |
 | [Sales Development Representative (SDR): State & Local - WEST](https://midas-tools.pages.dev/job/1j7dw7oaiby/) | Clearview | $60k – $70k a year | not given |
 | [Account Executive - State & Local - NE](https://midas-tools.pages.dev/job/0bg1v5e5xmn/) | Clearview | $180k – $250k a year | not given |
@@ -99,11 +94,11 @@ Search all 669,056 open jobs, with filters for pay, date, place and level: **[mi
 | [Sales Director](https://midas-tools.pages.dev/job/1ma26l2g9zu/) | Aeriz | $130k – $150k a year | not given |
 | [Operations Lead, Strategic Growth Initiatives](https://midas-tools.pages.dev/job/1j5by7e9v06/) | In Tandem | $160k – $180k a year | not given |
 | [Community Outreach Sales Rep (Patient Engagement Specialist)](https://midas-tools.pages.dev/job/0glscrhid9a/) | ConcertoCare | $19 – $23 an hour | 12-24 |
-| [EOR Account Executive](https://midas-tools.pages.dev/job/1nq24wt64de/) | talentpluto | $100k – $250k a year | 12-24 |
 | [B2B Campaign Strategist, SEO & GEO FULLY REMOTE](https://midas-tools.pages.dev/job/05r9uygaols/) | First Page Sage, LLC | $100k – $130k a year | 12-24 |
 | [Enterprise Account Executive US Central (Remote US Central)](https://midas-tools.pages.dev/job/0azbdilhxof/) | N8n | $220.5k – $258k a year | 12-24 |
 | [Account Manager - EMEA](https://midas-tools.pages.dev/job/1j1je38e86i/) | WeTravel | $42.5k a year | 12-24 |
 | [Account Executive, Commercial (Pacific Time Zone)](https://midas-tools.pages.dev/job/1ti97orbuu9/) | Airwallex | $186k – $268k a year | 12-24 |
+| [Senior Sales Development Representative - Southeast](https://midas-tools.pages.dev/job/1y82m3005k8/) | Dropzone AI | $30k – $95k a year | 12-24 |
 
 ## Customer support and success
 
@@ -117,6 +112,7 @@ Search all 669,056 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Medical Records Delivery Agent](https://midas-tools.pages.dev/job/01xfsml46a7/) | ChartSquad | $17 – $21 an hour | 12-27 |
 | [Psychotherapist](https://midas-tools.pages.dev/job/01gbusjhfux/) | BlueSky Telepsych | $65 – $70 an hour | 12-26 |
 | [Remote BCBA (2 days per month in clinic)](https://midas-tools.pages.dev/job/1f4t6a3k09z/) | Cortica - Neurodevelopmental | $94.2k – $115.3k a year | 12-25 |
 | [BCBA (Preschool, clinic, and in-home based)](https://midas-tools.pages.dev/job/1q70zqrg8cw/) | Cortica - Neurodevelopmental | $101.5k – $126.9k a year | 12-25 |
@@ -127,11 +123,13 @@ Search all 669,056 open jobs, with filters for pay, date, place and level: **[mi
 | [Physician - ADHD Diagnosis and Treatment](https://midas-tools.pages.dev/job/0x9r1111hjt/) | Receptive | $150 – $200 an hour | not given |
 | [Psychiatric Nurse Practitioner - ADHD Diagnosis and Treatment](https://midas-tools.pages.dev/job/05m2ytjjr57/) | Receptive | $120 an hour | not given |
 | [Principal Economist, Healthcare Systems, Value, & Policy](https://midas-tools.pages.dev/job/0x8irfkho2s/) | American Institutes for Research | $150k – $185k a year | 12-24 |
+| [EPIC PRELUDE/CADENCE CLINICAL APPLICATIONS ANALYST III](https://midas-tools.pages.dev/job/1hi96hnkkyp/) | Moffitt | $89.3k – $136.1k a year | 12-24 |
 
 ## Finance, legal and people
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Recruiter](https://midas-tools.pages.dev/job/1un24o85b58/) | Moss Consulting | $37.5 – $50 an hour | 12-27 |
 | [Senior Staff Attorney/Senior Counsel](https://midas-tools.pages.dev/job/1lh9kh8b94g/) | UC Law SF | $92.4k – $110k a year | 12-27 |
 | [Truck Driver Recruiter - CDL Recruiter - Remote 1099 Position](https://midas-tools.pages.dev/job/143hd7iibgv/) | J Rose Logistics | $1,000 – $5,000 a month | 12-27 |
 | [Vice President of Finance, WhyHunger](https://midas-tools.pages.dev/job/0ptlwup62l9/) | Mirkin Solutions - Your People Operatio… | $175k – $195k a year | 12-25 |
@@ -149,10 +147,10 @@ Search all 669,056 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Admissions Representative](https://midas-tools.pages.dev/job/01o27tc5lk2/) | Northpoint Recovery Holdings, LLC | $22 – $28 an hour | 12-27 |
 | [Registrar Operations Specialist](https://midas-tools.pages.dev/job/0n1t6boi7fx/) | Cotulla Education | $25 – $32 an hour | 12-27 |
 | [Founding Marketer (USA)](https://midas-tools.pages.dev/job/04i5930blti/) | Pear VC | $80k – $175k a year | 12-26 |
 | [Territory Manager (Eastern Washington)](https://midas-tools.pages.dev/job/12ast9r1aqd/) | Halter | $140k – $165k a year | 12-26 |
-| [Chief of Staff to the CEO](https://midas-tools.pages.dev/job/1rmvfkv0zvq/) | Clera | $150k – $225k a year | 12-26 |
 | [Remote Licensed Behavior Analyst (BCBA)](https://midas-tools.pages.dev/job/1lmzru13gj1/) | Cortica - Neurodevelopmental | $94.2k – $115.3k a year | 12-25 |
 | [Strategy & Operations Manager - Brokerage](https://midas-tools.pages.dev/job/116sh851p6s/) | Savvy | $117k – $131k a year | 12-25 |
 | [Senior Client Associate (West Coast)](https://midas-tools.pages.dev/job/199pjns4nyi/) | Savvy | $70k – $75k a year | 12-25 |
@@ -167,7 +165,6 @@ Search all 669,056 open jobs, with filters for pay, date, place and level: **[mi
 | [Senior Head of Risk Management](https://midas-tools.pages.dev/job/0chuc31644o/) | inDrive | $130k – $165k a year | not given |
 | [Regulatory Business System Analyst](https://midas-tools.pages.dev/job/0xtpcjii49e/) | Thorne | $31.25 – $36.06 an hour | not given |
 | [Communications Intern](https://midas-tools.pages.dev/job/11gf1hie7qy/) | Multiplier Project | $18.4 an hour | not given |
-| [Proposal Director](https://midas-tools.pages.dev/job/186ntnxlxst/) | Trilongroup | $125k – $135k a year | not given |
 | [Field Service Technician](https://midas-tools.pages.dev/job/1pf5eemif7n/) | Group O | $25 – $45 an hour | not given |
 | [Field Service Technician - Level 2-3](https://midas-tools.pages.dev/job/1fqln6z90mi/) | Group O | $35 – $45 an hour | not given |
 | [Technical Project Manager](https://midas-tools.pages.dev/job/1iq4pui9p8b/) | Group O | $90k – $120k a year | not given |
@@ -202,6 +199,9 @@ Search all 669,056 open jobs, with filters for pay, date, place and level: **[mi
 | [Deployment Strategist](https://midas-tools.pages.dev/job/1c83bg0jkqs/) | Harness | $135k – $169k a year | 12-24 |
 | [Business Reporter](https://midas-tools.pages.dev/job/0620t8sg65m/) | More Perfect Union | $100k a year | 12-24 |
 | [Corporate Pro Bono Specialist (Part-time, Temporary)](https://midas-tools.pages.dev/job/1pmcx8w0ynz/) | Taproot Foundation | $45 an hour | 12-24 |
+| [Senior Project Manager](https://midas-tools.pages.dev/job/02m53g0lhpm/) | Terra-Gen Operating Company LLC | $180k – $215k a year | 12-24 |
+| [Sr. Consultant - Smart Buildings](https://midas-tools.pages.dev/job/1c23nrecesq/) | CannonDesign | $94.2k – $117.8k a year | 12-24 |
+| [Creative Generalist](https://midas-tools.pages.dev/job/1gl7rtk43ti/) | Vizcom | $120k – $180k a year | 12-24 |
 
 ## Where the jobs come from
 
