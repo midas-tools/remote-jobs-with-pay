@@ -1,11 +1,36 @@
 # Entry-level jobs in the United States
 
-New in the last seven days: 1,436 open, 120 of the newest below, at most four per company. Updated 2026-12-30 17:16 UTC. [Back to remote jobs](README.md)
+New in the last seven days: 1,391 open, 120 of the newest below, at most four per company. Updated 2026-12-30 22:55 UTC. [Back to remote jobs](README.md)
 
-Search all 676,520 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
+Search all 677,730 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
 
 | Job | Company | Pay | Place | Posted |
 |---|---|---|---|---|
+| [Entry-Level Transportation Engineer - Traffic & ITS](https://midas-tools.pages.dev/job/0tncdyf4it4/) | Olsson | not published | Dallas, TX | 12-30 |
+| [Nutrition Education Coordinator](https://midas-tools.pages.dev/job/0uubeku73m3/) | Brazos Valley Food Bank, Inc. | $42k – $47.3k a year | Bryan, TX, United States | 12-30 |
+| [Entry-Level Business Development Associate (Remote)](https://midas-tools.pages.dev/job/0diuq69ge0z/) | Fisher Agencies | not published | MA, United States | 12-30 |
+| [Remote Customer Service Representative Entry-Level with Growth Development](https://midas-tools.pages.dev/job/1fryl8n0er8/) | Fisher Agencies | not published | NJ, United States | 12-30 |
+| [Entry-Level Auto Technician (2nd Shift)](https://midas-tools.pages.dev/job/05gk517hbw3/) | Carvana | not published | Greenfield, IN | 12-30 |
+| [Entry-level Auto Technician](https://midas-tools.pages.dev/job/0e1oxenarlj/) | Carvana | not published | Greenfield, IN | 12-30 |
+| [Entry Level Mechanic](https://midas-tools.pages.dev/job/1lzihwal0mb/) | Carvana | not published | Heath, OH | 12-30 |
+| [Outside Sales Representative (Entry Level/ Salary & Commission)](https://midas-tools.pages.dev/job/16325uiffd0/) | Socket Telecom LLC | not published | Columbia, MO, United States | 12-30 |
+| [Physical Education Teacher](https://midas-tools.pages.dev/job/0s7ndvb4w27/) | Compass Collegiate Academy | not published | North Charleston, SC, United States | 12-30 |
+| [Art and Gardening Teacher (Part-time)](https://midas-tools.pages.dev/job/0g16cbq2k7k/) | Compass Collegiate Academy | not published | North Charleston, SC, United States | 12-30 |
+| [Sales Support](https://midas-tools.pages.dev/job/0hqwkrq21qr/) | Alliance Beverage Distributing | not published | Grand Rapids, MI, United States | 12-30 |
+| [Telecommunications Tower Technician - Entry Level - Service](https://midas-tools.pages.dev/job/14nudt5hupb/) | Murphy Tower Service LLC | not published | Carlisle, IA, United States | 12-30 |
+| [7am to 3pm Caregiver](https://midas-tools.pages.dev/job/1kfa3cvac3k/) | Comfort Keepers of St. Cloud, MN | not published | St. Cloud, MN, United States | 12-30 |
+| [Entry Door Technician](https://midas-tools.pages.dev/job/1yt8z4g3n5a/) | DH Pace | not published | Salem NH | 12-30 |
+| [Entry Level Sales](https://midas-tools.pages.dev/job/0ma6wdf6nu1/) | Home Genius Exteriors | $65k – $90k a year | Fredericksburg, VA, United States | 12-30 |
+| [Entry Level Sales Representative](https://midas-tools.pages.dev/job/14r4kl89ttq/) | Home Genius Exteriors | $65k – $90k a year | Glen Allen, VA, United States | 12-30 |
+| [Warehouse Associate](https://midas-tools.pages.dev/job/054mwnhiyix/) | APTURA Group | not published | Indianapolis, IN, United States | 12-30 |
+| [Commercial Real Estate Analyst](https://midas-tools.pages.dev/job/13qbw1g7hn2/) | Townhouse Partners | not published | New York, NY, United States | 12-30 |
+| [Data Entry Specialist](https://midas-tools.pages.dev/job/1mxu3lrm2ez/) | ExcelHealth Group LLC | $15 – $16 an hour | Murfreeboro, TN, United States | 12-30 |
+| [Career Services Specialist](https://midas-tools.pages.dev/job/1xexm0h6cdy/) | Break Through Tech | $80.8k – $86.5k a year | New York, NY, United States | 12-30 |
+| [Entry Level - Mig Welder / Fitter-Welder](https://midas-tools.pages.dev/job/10mxvn468no/) | Ken Garner Manufacturing | not published | Rural Hall, NC, United States | 12-30 |
+| [Medical Assistant - Dermatology](https://midas-tools.pages.dev/job/0q3i1m78rdn/) | MidState Skin Institute | not published | Ocala, FL, United States | 12-30 |
+| [Pet Sitter/Dog Walker - Buckhead (Flexible Schedule)](https://midas-tools.pages.dev/job/0phbvf2gncg/) | CutiePaws LLC | not published | Atlanta, GA, United States | 12-30 |
+| [Dog Walker - Brookhaven/Atlanta (Flexible Schedule)](https://midas-tools.pages.dev/job/0siyx8blzr8/) | CutiePaws LLC | not published | Brookhaven, GA, United States | 12-30 |
+| [Cat Sitter - Intown Atlanta (Flexible Schedule)](https://midas-tools.pages.dev/job/0l54g59ig0o/) | CutiePaws LLC | not published | Atlanta, GA, United States | 12-30 |
 | [Assembler - 3rd Shift](https://midas-tools.pages.dev/job/0z68y2egnug/) | Rittal LLC | not published | Urbana, OH, United States | 12-30 |
 | [Assembler - 2nd Shift](https://midas-tools.pages.dev/job/1u4oktng201/) | Rittal LLC | not published | Urbana, OH, United States | 12-30 |
 | [Assembler - 1st Shift](https://midas-tools.pages.dev/job/1s8g3l1c228/) | Rittal LLC | not published | Urbana, OH, United States | 12-30 |
@@ -55,6 +80,7 @@ Search all 676,520 open jobs, with filters for pay, date, place and level: **[mi
 | [All-Boys Residential Youth Mentor](https://midas-tools.pages.dev/job/1w25ymzdqr4/) | CJR | not published | Litchfield, CT, United States | 12-29 |
 | [Personal Attendant](https://midas-tools.pages.dev/job/169fxwk3pa3/) | Empowered Milestones, LLC | $20 – $21 an hour | Oakland, CA, United States | 12-29 |
 | [Entry Level Account Manager - Schaumburg, IL](https://midas-tools.pages.dev/job/1lchjmn9egh/) | Universal Energy Solutions | not published | Schaumburg, IL, United States | 12-29 |
+| [On-Air Host & Producer - NFL show(s) on YouTube](https://midas-tools.pages.dev/job/0eifvm3c3yd/) | Chat Sports | not published | Dallas, TX, United States | 12-29 |
 | [Retail Sales Associate - Oakland North](https://midas-tools.pages.dev/job/04pfvlp00wm/) | Pet Food Express | $17.85 – $18.85 an hour | Oakland, CA, United States | 12-29 |
 | [Insurance Loss Control Surveyor](https://midas-tools.pages.dev/job/1na2krcevfq/) | Davies Risk Services | not published | McCandless, PA, United States | 12-29 |
 | [Operations Specialist](https://midas-tools.pages.dev/job/0g016nuhnmm/) | Flexcar | not published | Charlotte, NC, United States | 12-29 |
@@ -74,13 +100,19 @@ Search all 676,520 open jobs, with filters for pay, date, place and level: **[mi
 | [Cook 1000 Bonus](https://midas-tools.pages.dev/job/0xksuwv2dfz/) | Cassia | $19.4 – $23.65 an hour | Eden Prairie, MN, United States | 12-29 |
 | [Emergency Medical Technician](https://midas-tools.pages.dev/job/024llwaiktp/) | Ramp Health | not published | Culpepper, VA, United States | 12-29 |
 | [In-Home Caregiver - Alleghany](https://midas-tools.pages.dev/job/0aa652qioig/) | AmeriCare Plus | not published | Alleghany, VA, United States | 12-29 |
+| [Express Technician Entry Level](https://midas-tools.pages.dev/job/0kgyip55xhe/) | Performance Chrysler Jeep Dodge RAM Cen… | $28k – $33k a year | Centerville, OH, United States | 12-29 |
 | [Procurement Specialist](https://midas-tools.pages.dev/job/13yv0jw0jsb/) | SV Microwave | not published | West Palm Beach, FL, United States | 12-29 |
+| [Graduate Engineer, Site Design](https://midas-tools.pages.dev/job/0gwcl7ykyhi/) | Westwood Professional Services Inc | $75k – $80k a year | Englewood, CO, United States | 12-29 |
+| [Civil Graduate Engineer, Transportation](https://midas-tools.pages.dev/job/1r16ou4g73j/) | Westwood Professional Services Inc | not published | Appleton, WI, United States | 12-29 |
+| [Civil Graduate Engineer - Water/Wastewater](https://midas-tools.pages.dev/job/1a4vdzr7nqa/) | Westwood Professional Services Inc | not published | Las Vegas, NV, United States | 12-29 |
+| [Civil Graduate Engineer - Land Development](https://midas-tools.pages.dev/job/1o2fctg12w1/) | Westwood Professional Services Inc | not published | Scottsdale, AZ, United States | 12-29 |
 | [Event Show Demonstrator / Brand Ambassador](https://midas-tools.pages.dev/job/1alirhyluxg/) | Luxury Bath Technologies | $18 – $22 an hour | Vallejo, CA, United States | 12-29 |
 | [Install Technician](https://midas-tools.pages.dev/job/0txzkiriz3k/) | United Gaming, LLC | not published | Union City, GA, United States | 12-29 |
 | [Install Technicians](https://midas-tools.pages.dev/job/01p2ax787yd/) | United Gaming, LLC | not published | Marietta, GA, United States | 12-29 |
 | [Load Builder Needed in the Great State of Alabama](https://midas-tools.pages.dev/job/07nd2y51wnj/) | Contract Lumber | $18 – $22 an hour | Decatur, AL, United States | 12-29 |
 | [Warehouse Techincian](https://midas-tools.pages.dev/job/1k5q4tyckhv/) | United Gaming, LLC | not published | Morrow, GA, United States | 12-29 |
 | [Associate Account Manager, Commercial Insurance](https://midas-tools.pages.dev/job/0z9iduig1mp/) | Pathfinder LL & D Insurance San Antonio | $42k – $50k a year | San Antonio, TX, United States | 12-29 |
+| [Unarmed Security Officer - Walk-In Interviews. January 12th, 9AM-1PM](https://midas-tools.pages.dev/job/14jvvoi4fes/) | Private Eye Protection | not published | Atlanta, GA, United States | 12-29 |
 | [Licensed Practical Nurse LPN 5000 Bonus](https://midas-tools.pages.dev/job/1oi80w0117b/) | Cassia | $27 – $31.33 an hour | Dassel, MN, United States | 12-29 |
 | [Prep Cook- Evenings](https://midas-tools.pages.dev/job/0li3tbf52s8/) | Ponca City Development Authority | not published | Braman, OK, United States | 12-29 |
 | [Line Cook- Evenings](https://midas-tools.pages.dev/job/1rwy7alljxd/) | Ponca City Development Authority | not published | Braman, OK, United States | 12-29 |
@@ -88,44 +120,12 @@ Search all 676,520 open jobs, with filters for pay, date, place and level: **[mi
 | [Upcoming Job Fair - Entry - Level Maintenance Technician - Olympus at The Canyo…](https://midas-tools.pages.dev/job/1bkiaxa6pu8/) | Olympus Property | not published | Herriman, UT | 12-29 |
 | [Busser/ Utility Evenings](https://midas-tools.pages.dev/job/0qrcqojhz8q/) | Ponca City Development Authority | not published | Braman, OK, United States | 12-29 |
 | [Line Cook - Cocinero](https://midas-tools.pages.dev/job/0y8fhglghhr/) | Salted | $18 – $23 an hour | Chicago, IL, United States | 12-29 |
+| [Housekeeper (Part-Time)](https://midas-tools.pages.dev/job/0b9lh4r88xe/) | Racine Country Club | $17 – $19 an hour | Racine, WI, United States | 12-29 |
 | [Deputy Clerk](https://midas-tools.pages.dev/job/1pbjyprgl5f/) | Miami County | not published | Troy, OH, United States | 12-29 |
 | [Packaging Changeover Specialist](https://midas-tools.pages.dev/job/1pji3u3k015/) | Nature's Way | not published | Green Bay, WI, United States | 12-29 |
 | [Residential Counselor - Full Time/Part Time](https://midas-tools.pages.dev/job/1ti7fg6hmfd/) | Evolve Treatment Centers | $21 – $29 an hour | Sacramento, CA, United States | 12-29 |
 | [Beauty Advisor - Part Time - Keystone Crossing](https://midas-tools.pages.dev/job/0sdyuvlcpoz/) | L'Occitane En Provence | not published | Indianapolis, IN, United States | 12-29 |
 | [Field Roof Inspector - Lafayette, LA](https://midas-tools.pages.dev/job/0rpqho227w8/) | Hancock Claims Consultants Technicians | not published | Lafayette, LA, United States | 12-29 |
-| [Physical Therapist — Outpatient Orthopedics & Pelvic Health](https://midas-tools.pages.dev/job/0mfbc2lc1li/) | Physiofit Physical Therapy & Wellne | $95k – $139k a year | Los Altos, CA, United States | 12-29 |
-| [Mission Integration Engineer](https://midas-tools.pages.dev/job/1l2dkhhfytw/) | Exolaunch Inc. | not published | Denver, USA | 12-29 |
-| [Part - Time Leasing Consultant](https://midas-tools.pages.dev/job/0l8you1j7tg/) | University Partners | not published | Morado on Berry, Fort Worth, TX, United… | 12-29 |
-| [Zipfizz Promoter - Gretchen](https://midas-tools.pages.dev/job/032m2ag8dl2/) | Zipfizz Corporation | not published | Coeur d'Alene, ID, United States | 12-29 |
-| [Child Welfare Assistant](https://midas-tools.pages.dev/job/19wfxd9ay29/) | Oklahoma Human Services | not published | Stillwater, OK, United States | 12-29 |
-| [Retail Sales Associate - Davis](https://midas-tools.pages.dev/job/1g03gz12def/) | Pet Food Express | $17.7 – $18.85 an hour | Davis, CA, United States | 12-29 |
-| [CNA/NA/PCA - Warm Springs](https://midas-tools.pages.dev/job/09reh0hgaag/) | AmeriCare Plus | not published | Warm Springs, VA, United States | 12-29 |
-| [Junior Developer](https://midas-tools.pages.dev/job/00512evapwm/) | mthree Recruiting Portal | $62k – $67k a year | Chicago, Illinois, United States | 12-29 |
-| [Utilities Maintenance Assistant](https://midas-tools.pages.dev/job/020afnhh13v/) | Poarch Band of Creek Indians | not published | Atmore, AL, United States | 12-29 |
-| [Sales Associate](https://midas-tools.pages.dev/job/1rwhh2e1ewy/) | Renew Fitness | not published | Latham, NY, United States | 12-29 |
-| [Registered Nurse (RN), per diem - Women's Health](https://midas-tools.pages.dev/job/0ojknw7lsk3/) | Ageless Mens Health | not published | Langhorne, PA, United States | 12-29 |
-| [Data Entry Operator](https://midas-tools.pages.dev/job/02496iq5gtp/) | Paper Alternative Solutions, Inc | $16 an hour | Latham, NY, United States | 12-29 |
-| [Field Roof Inspector - (Syracuse, NY)](https://midas-tools.pages.dev/job/1wp6gexluvp/) | Hancock Claims Consultants Technicians | not published | Syracuse, NY, United States | 12-29 |
-| [Sales Rep / Inside Costco / No Experience Required](https://midas-tools.pages.dev/job/091bc2ycmcf/) | Zipfizz Corporation | not published | Sheridan, CO, United States | 12-29 |
-| [Housewares Processor/Handler](https://midas-tools.pages.dev/job/044bqan7ron/) | Goodwill Mid Michigan | not published | Lapeer, MI, United States | 12-29 |
-| [CNA - Training provided](https://midas-tools.pages.dev/job/0tir3pve3dr/) | Procare HR | not published | Milaca, MN, United States | 12-29 |
-| [Cashier](https://midas-tools.pages.dev/job/05k8flk8zzv/) | Goodwill Mid Michigan | not published | Lapeer, MI, United States | 12-29 |
-| [CDL A Local Driver - Avail Holiday Bonus](https://midas-tools.pages.dev/job/0tifuqp2dy1/) | GAATCO | not published | Fredericksburg, VA, United States | 12-29 |
-| [Resident Assistant - RA - CNA](https://midas-tools.pages.dev/job/01t60gy90ks/) | Tapestry Senior Living | $15 – $17 an hour | Tallahassee, FL, United States | 12-29 |
-| [CDL A Delivery Driver, Home Daily Position](https://midas-tools.pages.dev/job/0toefau67o5/) | GAATCO | not published | Spotsylvania, VA, United States | 12-29 |
-| [Local CDL A Truck Driver – Holiday Bonus Opportunity](https://midas-tools.pages.dev/job/1bh0lm8loru/) | GAATCO | not published | King George, VA, United States | 12-29 |
-| [Local CDL A Truck Driving Opportunity](https://midas-tools.pages.dev/job/0loqpfxax7p/) | GAATCO | not published | Bowling Green, VA, United States | 12-29 |
-| [Dispensary Associate - GrowHealthy (Tallahassee)](https://midas-tools.pages.dev/job/1fy7t8c92m8/) | iAnthus Capital | not published | Tallahassee, FL, United States | 12-29 |
-| [Logistics Analyst](https://midas-tools.pages.dev/job/1um1cn6ii47/) | Synectic Solutions Inc | $27.19 – $30.05 an hour | China Lake, CA, United States | 12-29 |
-| [Business Development Specialist - Mandarin](https://midas-tools.pages.dev/job/05dwpr74evt/) | HungryPanda | not published | Pittsburgh, PA, United States | 12-29 |
-| [Behavioral Health Technician BHT Position](https://midas-tools.pages.dev/job/1czorjmgyyr/) | NANA Healthcare Management, LLC | not published | Tallapoosa, GA, United States | 12-29 |
-| [Client Onboarding Representative](https://midas-tools.pages.dev/job/179xnpck45j/) | Nuvant Consulting Group | not published | United States | 12-29 |
-| [Account Manager](https://midas-tools.pages.dev/job/1hj8er26wqm/) | Nuvant Consulting Group | not published | Las Vegas, NV, United States | 12-29 |
-| [PT Maintenance Technician](https://midas-tools.pages.dev/job/0o535hp7eq4/) | Vista Prairie Communities | $17.11 – $20.3 an hour | Alexandria, MN, United States | 12-29 |
-| [Account Representative](https://midas-tools.pages.dev/job/1s6zwzk9tjf/) | Nuvant Consulting Group | not published | Las Vegas, NV, United States | 12-29 |
-| [Hospice CNA](https://midas-tools.pages.dev/job/1llzxm0ap2f/) | Stillwater Hospice, LLC | $18 – $22 an hour | Butte, MT, United States | 12-29 |
-| [Coordinator, Community Outreach & Events](https://midas-tools.pages.dev/job/0nvuni79h79/) | Family Services Inc. | not published | Poughkeepsie, NY, United States | 12-29 |
-| [RECENT GRADUATES - Virtual Entry Level Leadership](https://midas-tools.pages.dev/job/1xr0avogrjn/) | American Income Life | not published | TX, United States | 12-29 |
 
 ## Where the jobs come from
 
