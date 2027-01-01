@@ -1,0 +1,30 @@
+name: Site clock
+
+# Every two hours: tells midashire.com to check for new jobs and changed job ads, so that people get the notifications they asked for.
+on:
+  schedule:
+    - cron: '41 */2 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: site-clock
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Tick until nothing is left
+        run: |
+          fails=0
+          for i in $(seq 1 300); do
+            answer=$(curl -s --max-time 30 -A 'midas-site-clock' https://midashire.com/api/push/tick || true)
+            case "$answer" in
+              *'"more":false'*) echo "done after $i calls"; exit 0 ;;
+              *'"more":true'*) sleep 1 ;;
+              *) fails=$((fails + 1)); if [ "$fails" -ge 5 ]; then echo 'no usable answer five times'; exit 1; fi; sleep 20 ;;
+            esac
+          done
+          echo 'more is left for the next time'
