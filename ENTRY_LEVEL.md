@@ -1,136 +1,136 @@
 # Entry-level jobs in the United States
 
-New in the last seven days: 1,463 open, 120 of the newest below, at most four per company. Updated 2026-12-31 22:49 UTC. [Back to remote jobs](README.md)
+New in the last seven days: 1,623 open, 120 of the newest below, at most four per company. Updated 2027-01-01 02:38 UTC. [Back to remote jobs](README.md)
 
-Search all 682,020 open jobs, with filters for pay, date, place and level: **[midas-tools.pages.dev/jobs](https://midas-tools.pages.dev/jobs/)**
+Search all 679,804 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
 
 | Job | Company | Pay | Place | Posted |
 |---|---|---|---|---|
-| [Entry Level Sales (Base Pay + Benefits)](https://midas-tools.pages.dev/job/08wjc9y1g6x/) | Green Star Exteriors | $70k – $140k a year | Red Bank, New Jersey, Red Bank, NJ | not given |
-| [Caregiver](https://midas-tools.pages.dev/job/1bx93nmee4h/) | European Service at Home, Inc | not published | DeKalb, IL, United States | 12-31 |
-| [Culinary Experience Team Member](https://midas-tools.pages.dev/job/00wy7kelb16/) | Impact Kitchen | not published | New York, NY, United States | 12-31 |
-| [Roofer](https://midas-tools.pages.dev/job/0x1yw40efla/) | Baker Roofing Company | not published | Tampa, FL, United States | 12-31 |
-| [Mail Carrier](https://midas-tools.pages.dev/job/1qxs1j5jsuw/) | TNStumpff Enterprises | not published | Gloversville, NY, United States | 12-31 |
-| [Mail Carrier - CDS](https://midas-tools.pages.dev/job/1s2mdig7i32/) | TNStumpff Enterprises | not published | Holbrook, AZ, United States | 12-31 |
-| [Surveillance Investigator I - Entry Level](https://midas-tools.pages.dev/job/0kwzycwg03h/) | Command Investigations, LLC | $20 – $25 an hour | Philadelphia, PA, United States | 12-31 |
-| [Beautician Licensed Cosmetologist 5000 Bonus](https://midas-tools.pages.dev/job/0xce9gk9qdr/) | Cassia | not published | Bismarck, ND, United States | 12-31 |
-| [Business Development Support Specialist](https://midas-tools.pages.dev/job/02zy69y7mxv/) | Imperial Construction | not published | Weatherford, TX, United States | 12-31 |
-| [Entry-Level Automotive Detailer / Lot Attendant](https://midas-tools.pages.dev/job/0av9jr52h1p/) | Carvana | not published | Elyria, OH | 12-31 |
-| [Caregiver (Chicago Office)](https://midas-tools.pages.dev/job/046jiphhpf8/) | European Service at Home, Inc | not published | Chicago, IL, United States | 12-31 |
-| [Caregiver (Morris Office)](https://midas-tools.pages.dev/job/1d8xfe1cizd/) | European Service at Home, Inc | not published | Coal City, IL, United States | 12-31 |
-| [Caregiver](https://midas-tools.pages.dev/job/0cye8rw5ddh/) | CareOne Senior Care | $16 – $18 an hour | Rochester Hills, MI, United States | 12-31 |
-| [HR Data Entry Administrative Assistant](https://midas-tools.pages.dev/job/0xa10nvkggz/) | Hays Electrical Services | not published | Houston, TX, United States | 12-31 |
-| [Structural Engineer - Entry Level - Existing Buildings](https://midas-tools.pages.dev/job/0s7ebak3780/) | Forma Engineering | not published | Gahanna, OH, United States | 12-31 |
-| [Home Care Caregiver](https://midas-tools.pages.dev/job/0xm74430yx8/) | CareOne Senior Care | $16 – $18 an hour | Birmingham, MI, United States | 12-31 |
-| [Entry-level Auto Technician](https://midas-tools.pages.dev/job/0qw62cqbo6f/) | Carvana | not published | Trenton, OH | 12-31 |
-| [Front Desk Associate - Part-Time](https://midas-tools.pages.dev/job/01rm71ycdr8/) | Pratum Companies | not published | Baltimore, MD, United States | 12-31 |
-| [Entry Level AI Engineer](https://midas-tools.pages.dev/job/049v74b6f31/) | Red Hawk Technologies | not published | Cincinnati, OH, United States | 12-31 |
-| [Production Associate](https://midas-tools.pages.dev/job/074nvg7epuf/) | Tucker Door and Trim | not published | Monroe, GA, United States | 12-31 |
-| [Underwriting Specialist](https://midas-tools.pages.dev/job/0q6mji25h3j/) | eCapital | not published | Lenexa, KS, United States | 12-31 |
-| [Entry-Level Auto Technician (2nd Shift- Mon-Thurs)](https://midas-tools.pages.dev/job/1h9ium3jjs7/) | Carvana | not published | Elyria, OH | 12-31 |
-| [Companion Caregiver](https://midas-tools.pages.dev/job/0a56uh5f2qd/) | CareOne Senior Care | $16 – $18 an hour | Farmington Hills, MI, United States | 12-31 |
-| [Entry-Level Auto Mechanic](https://midas-tools.pages.dev/job/1xbjfc39md5/) | Carvana | $21 – $24 an hour | Framingham, MA | 12-31 |
-| [Home Care Professional](https://midas-tools.pages.dev/job/1k0tqksbztu/) | CareOne Senior Care | $17 – $19 an hour | Ann Arbor, MI, United States | 12-31 |
-| [IT Technical Support Analyst](https://midas-tools.pages.dev/job/14pyuosl9gb/) | PSA Security | $25 – $30 an hour | Westminster, CO, United States | 12-31 |
-| [Chocolatier](https://midas-tools.pages.dev/job/12jp3ega4k7/) | Ghirardelli Chocolate Company | not published | Tracy, CA, United States | 12-31 |
-| [Entry Level Sales Representative](https://midas-tools.pages.dev/job/14r4kl89ttq/) | Home Genius Exteriors | $65k – $90k a year | Glen Allen, VA, United States | 12-31 |
-| [Sign-on BONUS for driving Caregivers](https://midas-tools.pages.dev/job/1fs8o8vadlp/) | Companions Forever | not published | Hartford, CT, United States | 12-31 |
-| [Sign-on BONUS for PT driving Caregiver](https://midas-tools.pages.dev/job/1kek9ulcpp5/) | Companions Forever | not published | Shelton, CT, United States | 12-31 |
-| [Part Time Caregiver - Hamden](https://midas-tools.pages.dev/job/1ophnjp7esm/) | Companions Forever | not published | Hamden, CT, United States | 12-31 |
-| [Cuidadoras a Tiempo Completo con Vehiculo](https://midas-tools.pages.dev/job/0jxku93hq6r/) | Companions Forever | not published | Bridgeport, CT, United States | 12-31 |
-| [Entry-Level Bodyshop Technician](https://midas-tools.pages.dev/job/1i6n490b2so/) | Ricart Automotive | $17 – $21 an hour | Columbus, OH, United States | 12-31 |
-| [Bellefonte Caregiver Part Time - Weekly Pay](https://midas-tools.pages.dev/job/0opeukphhls/) | Independent Home Health | not published | Bellefonte, PA, United States | 12-31 |
-| [Presuit Secretary (Entry Level)](https://midas-tools.pages.dev/job/1lkc5ki3hzq/) | Morgan & Morgan, P.A. | not published | Miami, Florida, United States | 12-31 |
-| [Entry Level Sales](https://midas-tools.pages.dev/job/0ma6wdf6nu1/) | Home Genius Exteriors | $65k – $90k a year | Fredericksburg, VA, United States | 12-31 |
-| [Project Coordinator, Architecture](https://midas-tools.pages.dev/job/1u52zz4j9cp/) | LGA Partners | not published | Cleveland, OH, United States | 12-31 |
-| [VIRTUAL Entry Level Benefits Specialist](https://midas-tools.pages.dev/job/1gx97yn8g2x/) | American Income Life | not published | TX, United States | 12-31 |
-| [Box Truck Helper](https://midas-tools.pages.dev/job/014fd1n1b48/) | Carter Lumber | not published | Nashville, TN, United States | 12-31 |
-| [Certified Medical Assistant - Ballantyne Primary Care](https://midas-tools.pages.dev/job/06z3ztt1q1y/) | Tryon Medical Partners | not published | Charlotte, NC, United States | 12-31 |
-| [Work from home Sales Agent](https://midas-tools.pages.dev/job/0hekjuxdjjb/) | Virtualite Business Process Outsourcing… | not published | United States | 12-31 |
-| [Inside Account Agent](https://midas-tools.pages.dev/job/0wn6wrpgs14/) | Virtualite Business Process Outsourcing… | not published | San Francisco, CA, United States | 12-31 |
-| [Outside Territory Sales Representative](https://midas-tools.pages.dev/job/1f6ezgdh5re/) | Virtualite Business Process Outsourcing… | not published | Memphis, TN, United States | 12-31 |
-| [Remote Account Development Consultant](https://midas-tools.pages.dev/job/0i62iwbh4fu/) | BuzzTech Media | not published | United States | 12-31 |
-| [Territory Manager](https://midas-tools.pages.dev/job/0ub90dag2ue/) | BuzzTech Media | not published | Baltimore, MD, United States | 12-31 |
-| [Sales Development Executive](https://midas-tools.pages.dev/job/03wm3idg20f/) | BuzzTech Media | not published | Tampa, FL, United States | 12-31 |
-| [Driver](https://midas-tools.pages.dev/job/0o7uzy66282/) | Caring Transitions | not published | Mankato, MN, United States | 12-31 |
-| [Hygiene Assistant](https://midas-tools.pages.dev/job/1m2rpzha7cy/) | Dentologie | $25 – $26 an hour | Seattle, WA, United States | 12-31 |
-| [Registered Dental Hygienist](https://midas-tools.pages.dev/job/11gp4uved1b/) | Dentologie | $62 – $67 an hour | Evanston, IL, United States | 12-31 |
-| [Cruise + Resort Booking Specialist (work from home)](https://midas-tools.pages.dev/job/1icjips5orj/) | Never Ending Travels | not published | Houston, TX, United States | 12-31 |
-| [Junior Litigation Attorney (Personal Injury)](https://midas-tools.pages.dev/job/090v8c1lujd/) | Omega Law Group PC | not published | West Hollywood, CA, United States | 12-31 |
-| [Jr Loan Officer](https://midas-tools.pages.dev/job/0rdgqdr2psp/) | PeopleFund | not published | Lubbock, TX, United States | 12-31 |
-| [Physical Therapy Technician](https://midas-tools.pages.dev/job/0vvoxjmlqn6/) | Doctors of Physical Therapy | not published | Carlsbad, CA, United States | 12-30 |
-| [Physical Therapy Technician - Part Time](https://midas-tools.pages.dev/job/1lptdgf3l8n/) | Doctors of Physical Therapy | not published | Maricopa, AZ, United States | 12-30 |
-| [Client Team Representative](https://midas-tools.pages.dev/job/1d1te2kffr0/) | FLC Haus | not published | Maitland, FL, United States | 12-30 |
-| [Entry Level - Event Assistant](https://midas-tools.pages.dev/job/0zlotq72xa8/) | FLC Haus | $45k – $50k a year | Orlando, FL, United States | 12-30 |
-| [Jobsite Clerk- New Albany, OH](https://midas-tools.pages.dev/job/1cuz38q40kc/) | MMR Group | not published | United States | 12-30 |
-| [Client Success Representative](https://midas-tools.pages.dev/job/1kqdclkcsfk/) | FLC Haus | not published | Orlando, FL, United States | 12-30 |
-| [Residential Aide](https://midas-tools.pages.dev/job/04l7qr6c4q9/) | Project Chesapeake | not published | Grasonville, MD, United States | 12-30 |
-| [Ground Technician](https://midas-tools.pages.dev/job/01517mvlofs/) | The Professional Tree Care Company | not published | Martinez, CA, United States | 12-30 |
-| [Bilingual Dental Front Desk Coordinator](https://midas-tools.pages.dev/job/0ondy31dark/) | Resource Center | not published | Dallas, TX, United States | 12-30 |
-| [Porter](https://midas-tools.pages.dev/job/1ugszf883su/) | Davey Coach Sales | $18 – $22 an hour | New Paris, IN, United States | 12-30 |
-| [Overnight Sweeper Truck Operator](https://midas-tools.pages.dev/job/04xwfk316jm/) | Gateway Service Group | not published | Morrow, GA, United States | 12-30 |
-| [Alumni Outreach and Mentor Programs Specialist](https://midas-tools.pages.dev/job/06xey9w2pz3/) | South Dakota State University Alumni &… | not published | Brookings, SD, United States | 12-30 |
-| [Recovery Support Technician - (part-time) As Needed](https://midas-tools.pages.dev/job/0z2qalmdslh/) | Elevate | $16 – $18 an hour | West Bend, WI, United States | 12-30 |
-| [Bilingual Prevention Services Coordinator](https://midas-tools.pages.dev/job/0pe83z6918u/) | Resource Center | not published | Dallas, TX, United States | 12-30 |
-| [Kitchen Line Cook - Tempe](https://midas-tools.pages.dev/job/10ugt9a7j1s/) | Mint Cannabis | not published | Tempe, AZ, United States | 12-30 |
-| [Philanthropic Fulfillment Specialist](https://midas-tools.pages.dev/job/1s898xrdctr/) | South Dakota State University Alumni &… | not published | Brookings, SD, United States | 12-30 |
-| [Commercial Cleaning](https://midas-tools.pages.dev/job/06twvrceazh/) | Environment Control Southwest Ohio Inco… | not published | Sidney, OH, United States | 12-30 |
-| [Janitorial Cleaning](https://midas-tools.pages.dev/job/08gjsl92y7q/) | Environment Control Southwest Ohio Inco… | not published | Fort Loramie, OH, United States | 12-30 |
-| [RV Park Store Clerk (KOA)](https://midas-tools.pages.dev/job/06odt7j5jgl/) | Feather Falls Casino | not published | Oroville, CA, United States | 12-30 |
-| [Evening Cleaning](https://midas-tools.pages.dev/job/076381e82yo/) | Environment Control Southwest Ohio Inco… | not published | Minster, OH, United States | 12-30 |
-| [Clinical Research Associate/Coordinator I](https://midas-tools.pages.dev/job/1c8dctqbqrb/) | Buck Institute | $25 – $30 an hour | Novato, CA, United States | 12-30 |
-| [HR and Onboarding Specialist](https://midas-tools.pages.dev/job/1n3ib968jqj/) | Mains'l | $50.7k – $58.4k a year | Brooklyn Park, MN, United States | 12-30 |
-| [Cook](https://midas-tools.pages.dev/job/18jo0nd1ylh/) | Ozaukee County | not published | United States | 12-30 |
-| [Daytime Dietary Aide - The Meadows](https://midas-tools.pages.dev/job/06f2i7m0wmm/) | HADC Services, LLC | not published | Wadena, MN, United States | 12-30 |
-| [RHYTHM / OMH Division CFASS Provider # 8689yc20m](https://midas-tools.pages.dev/job/1r8m6npeuqa/) | HASC Center Inc. | not published | Brooklyn, NY, United States | 12-30 |
-| [RHYTHM / OMH Division CFASS Provider (DSP) # 868dp46k7 CFSS](https://midas-tools.pages.dev/job/1b0mpgb1b69/) | HASC Center Inc. | not published | Inwood, NY, United States | 12-30 |
-| [RHYTHM / OMH Division Respite Provider (DSP) # 868bhxhtx](https://midas-tools.pages.dev/job/1s7g5t4kovx/) | HASC Center Inc. | not published | Brooklyn, NY, United States | 12-30 |
-| [RHYTHM / OMH Division Respite Provider (DSP) #8687drhar](https://midas-tools.pages.dev/job/0b3922agxee/) | HASC Center Inc. | not published | Brooklyn, NY, United States | 12-30 |
-| [Caregivers Needed In Oaks](https://midas-tools.pages.dev/job/0alcscp6e1b/) | Visiting Angels Greater Philadelphia | not published | Oaks, PA, United States | 12-30 |
-| [Junior Industrial Mechanic](https://midas-tools.pages.dev/job/1ndei8flwon/) | Ancient Crunch Inc. | $22 – $27 an hour | Hackettstown, NJ, United States | 12-30 |
-| [The Dam Bar - Bartender](https://midas-tools.pages.dev/job/0z6cu6m7l0f/) | Four Corners | not published | Heber City, UT, United States | 12-30 |
-| [The Dam Bar - Host](https://midas-tools.pages.dev/job/0vphq2cemiw/) | Four Corners | not published | Heber City, UT, United States | 12-30 |
-| [The Dam Bar - Busser](https://midas-tools.pages.dev/job/1mx1t5m71c8/) | Four Corners | not published | Heber City, UT, United States | 12-30 |
-| [Live-In Home Health Aide CHHA](https://midas-tools.pages.dev/job/0jkazgd9lmt/) | United Methodist Communities | $241 – $257 a day | Collingswood, NJ, United States | 12-30 |
-| [The Dam Bar - Server](https://midas-tools.pages.dev/job/15aky1e2ofi/) | Four Corners | not published | Heber City, UT, United States | 12-30 |
-| [Prevention Coordinator](https://midas-tools.pages.dev/job/139n4swaogm/) | Elevate | $18 – $19 an hour | Sheboygan, WI, United States | 12-30 |
-| [Mental Health Technician - Griffin Memorial Hospital](https://midas-tools.pages.dev/job/145ayfgh2n8/) | Oklahoma Department of Mental Health an… | not published | Norman, OK, United States | 12-30 |
-| [Project Engineer](https://midas-tools.pages.dev/job/0p1tw9v8f26/) | McKenney's Inc. | not published | Charlotte, NC, United States | 12-30 |
-| [Call Center - Grand Rapids MI](https://midas-tools.pages.dev/job/0l5uzhzlt0o/) | Applied Innovation | not published | Grand Rapids, MI, United States | 12-30 |
-| [Junior Service Desk Technician](https://midas-tools.pages.dev/job/1rpewbzadyn/) | Ignite IT | not published | Washington, DC, United States | 12-30 |
-| [Laundry Aide](https://midas-tools.pages.dev/job/0crfqdafz5v/) | Cassia | $20.59 – $22.59 an hour | Apple Valley, MN, United States | 12-30 |
-| [Physical Therapist - Outpatient](https://midas-tools.pages.dev/job/150df21h07k/) | Bonsai Rehab | not published | Summersville, SC, United States | 12-30 |
-| [Certified Nursing Assistant CNA](https://midas-tools.pages.dev/job/1fyj4xc3ms1/) | Cassia | $22.04 – $27.41 an hour | Minneapolis, MN, United States | 12-30 |
-| [Licensed Practical Nurse (LPN) - Home Health](https://midas-tools.pages.dev/job/0q77ban0nh1/) | 365 Health Services | $30 – $36 an hour | Reading, PA, United States | 12-30 |
-| [Junior Architectural Designer (Recent Graduate)](https://midas-tools.pages.dev/job/0mzzqh77c9y/) | Beyer Blinder Belle Architects and Plan… | $63k – $72k a year | New York, NY, United States | 12-30 |
-| [Hyper Wellness Representative](https://midas-tools.pages.dev/job/06n3l10mghy/) | Restore Hyper Wellness | not published | Chicago, IL, United States | 12-30 |
-| [Beauty Advisor - Full Time - Orlando Outlet](https://midas-tools.pages.dev/job/1vf9hoj9olf/) | L'Occitane En Provence | not published | Orlando, FL, United States | 12-30 |
-| [Hyper Wellness Representative and T-Shape 2 Practitioner](https://midas-tools.pages.dev/job/0eppkzs589f/) | Restore Hyper Wellness | not published | Evanston, IL, United States | 12-30 |
-| [Overnight Resident Assistant/CNA - The Meadows](https://midas-tools.pages.dev/job/1mtonv45ngg/) | HADC Services, LLC | not published | Wadena, MN, United States | 12-30 |
-| [Extraordinary Care Professionals Needed](https://midas-tools.pages.dev/job/16kt9xp1wsi/) | Visiting Angels Greater Philadelphia | not published | Springfield, PA, United States | 12-30 |
-| [Service Support Specialist](https://midas-tools.pages.dev/job/1lm36zl25yi/) | Tri - Lift Industries Inc. | not published | Greenville, SC, United States | 12-30 |
-| [Nurse Practitioner / Physician Assistant](https://midas-tools.pages.dev/job/1nnpr8p8dar/) | West Coast Wound | not published | Philadelphia, PA, United States | 12-30 |
-| [Hotel Housekeeper](https://midas-tools.pages.dev/job/19o64cy3myf/) | Hampton Inn Titusville/I-95 Kennedy Spa… | not published | Titusville, FL, United States | 12-30 |
-| [Direct Care Worker](https://midas-tools.pages.dev/job/08kie1763xu/) | 365 Health Services | not published | Pottstown, PA, United States | 12-30 |
-| [Junior IT Support Specialist](https://midas-tools.pages.dev/job/0qmk7s47bxk/) | Plumb Bill Pay | not published | San Diego, CA, United States | 12-30 |
-| [Junior BASH/PERL Scripter](https://midas-tools.pages.dev/job/14q2czum6wj/) | Omitron, Inc. | $128k – $158k a year | Alexandria, VA, United States | 12-30 |
-| [Warehouse Picker](https://midas-tools.pages.dev/job/19p5slxkogx/) | Watkins Distributing | not published | Billings, MT, United States | 12-30 |
-| [RBT - Clinic Days](https://midas-tools.pages.dev/job/06w7pbri8bd/) | Best ABA | not published | Haverhill, MA, United States | 12-30 |
-| [Packaging Team Member - Happy Valley](https://midas-tools.pages.dev/job/0uw611577b8/) | Mint Cannabis | not published | Phoenix, AZ, United States | 12-30 |
-| [Office Assistant](https://midas-tools.pages.dev/job/1p2p7cndjjj/) | ZEALOT | $19 – $22 an hour | Los Angeles, CA, United States | 12-30 |
-| [IT Junior Technician](https://midas-tools.pages.dev/job/0tu732i3iy5/) | Arc Herkimer | not published | Herkimer, NY, United States | 12-30 |
-| [Kitchen Team Member - Vienna](https://midas-tools.pages.dev/job/0106vrfcsnf/) | Call Your Mother Deli | $22 – $25 an hour | Vienna, VA, United States | 12-30 |
-| [Newport/Perry County Caregiver - Weekly Pay](https://midas-tools.pages.dev/job/0f27o41lh8g/) | Independent Home Health | not published | Newport, PA, United States | 12-30 |
-| [Physical Therapist Assistant - Outpatient](https://midas-tools.pages.dev/job/1r39mzg7fm1/) | Bonsai Rehab | not published | Charleston, WV, United States | 12-30 |
-| [Kitchen Team Member - Gainesville](https://midas-tools.pages.dev/job/0ozr9xc0cmg/) | Call Your Mother Deli | $27 – $28 an hour | Gainesville, VA, United States | 12-30 |
-| [Direct Support Professional (DSP)](https://midas-tools.pages.dev/job/19teq70koon/) | Independent Home Health | $16 – $18 an hour | Deer Lake, PA, United States | 12-30 |
-| [Automotive “C” Technician / Mechanic](https://midas-tools.pages.dev/job/17n32abijqa/) | Flexcar | $22 – $36.16 an hour | Richmond, CA, United States | 12-30 |
-| [BCBA, LABA](https://midas-tools.pages.dev/job/04amk853f9l/) | Best ABA | not published | Haverhill, MA, United States | 12-30 |
+| [HR Specialist (Employee Training)](https://midashire.com/job/0omuv14fqlv/) | Foxconn Industrial Internet - FII | $80k – $90k a year | San Jose, CA, United States | 12-31 |
+| [Compassionate Caregivers for Seniors Who Need a Friend](https://midashire.com/job/09vs0byc1ww/) | Visiting Angels Des Moines | not published | Des Moines, IA, United States | 12-31 |
+| [Caregivers Who Want More Than Just a Job](https://midashire.com/job/1kxy562hogm/) | Visiting Angels Des Moines | not published | Des Moines, IA, United States | 12-31 |
+| [Sales Executive - Low Voltage](https://midashire.com/job/0udg1zlaza2/) | SSI Fire & Safety Holdings, LLC. | not published | Huntsville, AL, United States | 12-31 |
+| [Business Development Associate - Hindi / Urdu](https://midashire.com/job/14ipwn7ce3i/) | Universal Processing | not published | Plano, TX, United States | 12-31 |
+| [Bilingual Business Development Associate](https://midashire.com/job/0zwm195kivz/) | Universal Processing | not published | New York, NY, United States | 12-31 |
+| [Recovery Coach Entry-Level Mental Health Aide](https://midashire.com/job/0xv2gzxhz07/) | Crestwood Behavioral Health | not published | Sacramento, California, United States | 12-31 |
+| [Business Development Associate - Bilingual in Vietnamese](https://midashire.com/job/0mg2uq8b104/) | Universal Processing | not published | Arcadia, CA, United States | 12-31 |
+| [Business Development Associate - Bilingual in Chinese](https://midashire.com/job/1z063732maj/) | Universal Processing | not published | Plano, TX, United States | 12-31 |
+| [Line Cook/Prep Cook](https://midashire.com/job/120v6inhbv2/) | Salted | $19 – $22 an hour | San Diego, CA, United States | 12-31 |
+| [Merchandiser](https://midashire.com/job/1hxo2a89lia/) | Watkins Distributing | not published | Pocatello, ID, United States | 12-31 |
+| [Day Services Caregiver](https://midashire.com/job/067wtrcfk87/) | Chrysalis | not published | Layton, UT, United States | 12-31 |
+| [Direct Support Professional (DSP)](https://midashire.com/job/03hdzxs7qhs/) | Achieving True Self | not published | Whitehall, PA, United States | 12-31 |
+| [Budtender Part-Time](https://midashire.com/job/0jqa4le3dy3/) | Vireo Health | not published | Moorhead, MN, United States | 12-31 |
+| [Budtender Full-Time](https://midashire.com/job/11potpak19c/) | Vireo Health | not published | Moorhead, MN, United States | 12-31 |
+| [Direct Support Professional (DSP)- Westmoreland County](https://midashire.com/job/1p3w15fb2uq/) | Achieving True Self | not published | Greensburg, United States | 12-31 |
+| [Medical Support Staff](https://midashire.com/job/19e5j3m6fpc/) | Chrysalis | not published | Las Vegas, NV, United States | 12-31 |
+| [In Home Caregiver](https://midashire.com/job/1de04pfirlv/) | Chrysalis | $14.5 – $15.5 an hour | Reno, NV, United States | 12-31 |
+| [Hotel Breakfast Attendant](https://midashire.com/job/137xrva23qu/) | Hampton Inn & Suites Port St. Lucie | not published | Port St. Lucie, FL, United States | 12-31 |
+| [Caregivers](https://midashire.com/job/002nk1zey4p/) | Comfort Keepers of Yuba Sutter and Neva… | not published | Chico, CA, United States | 12-31 |
+| [Automotive Service Cashier / Receptionist](https://midashire.com/job/0bhyn89b9i5/) | DARCARS Automotive Group | not published | Silver Spring, MD, United States | 12-31 |
+| [Advanced Practice Provider](https://midashire.com/job/0m2zzum748q/) | PainPoint Health | $100k – $120k a year | Little Rock, AR, United States | 12-31 |
+| [Certified Occupational Therapy Assistant](https://midashire.com/job/0tsy2ax7xs2/) | Varco Hospice, LLC | not published | Grand Prairie, TX, United States | 12-31 |
+| [Scheduler/ Staffing Coordinator](https://midashire.com/job/03ng0t6lgge/) | Cassia | not published | Johnston, IA, United States | 12-31 |
+| [Automotive Valet](https://midashire.com/job/0lt9i8f8t6r/) | DARCARS Automotive Group | not published | College Park, MD, United States | 12-31 |
+| [Car Sales Representative](https://midashire.com/job/0me3ma5l09p/) | DARCARS Automotive Group | not published | Frederick, MD, United States | 12-31 |
+| [Therapeutic Activity Coordinator](https://midashire.com/job/0n6h2as8h37/) | Cassia | $20.59 – $24.95 an hour | Hopkins, MN, United States | 12-31 |
+| [Daylight Latrobe Part Time -Direct Support Professional (DSP)](https://midashire.com/job/17snu05j8v2/) | Achieving True Self | not published | Latrobe, PA, United States | 12-31 |
+| [Shipping Clerk: LMI](https://midashire.com/job/18yjqj8aa2u/) | Ludlum Measurement, Inc (VPI Technology… | not published | Sweetwater, TX, United States | 12-31 |
+| [ABA Behavioral Health Technician (BHT)](https://midashire.com/job/1t55ofn7gxw/) | Achieving True Self | not published | Finleyville, PA, United States | 12-31 |
+| [Entry Level Diesel Mechanic/Technician (2243)](https://midashire.com/job/09efqyc2nva/) | Kooner Fleet Management Solutions | $20 – $25 an hour | Tucson, AZ, United States | 12-31 |
+| [Direct Support Professional, Respite - Part Time](https://midashire.com/job/1a5moma71fw/) | Child & Family Focus, Inc. | $18 – $20 an hour | Doylestown, PA, United States | 12-31 |
+| [Cyber Support Analyst w/Secret Clearance](https://midashire.com/job/1l2kadn4a4t/) | Watershed Security | $40k – $50k a year | Norfolk, VA, United States | 12-31 |
+| [Medical Companion Driver (HHA)](https://midashire.com/job/1g9z62xgyz3/) | HouseWorks Home Care | not published | Jamaica Plain, MA, United States | 12-31 |
+| [Safety Service Technician (Entry)](https://midashire.com/job/0oxw5707559/) | Onsite Safety, Inc. | $16.5 an hour | Fort Myers, FL, United States | 12-31 |
+| [Home Health Aide/CNA](https://midashire.com/job/0ohqybl3t8u/) | HouseWorks Home Care | not published | Marlborough, MA, United States | 12-31 |
+| [Home Health Aide Weekends Only](https://midashire.com/job/1oagfqrjuvm/) | HouseWorks Home Care | not published | Newton, MA, United States | 12-31 |
+| [Home Health Aide / CNA (Short Shifts)](https://midashire.com/job/19lnif6li60/) | HouseWorks Home Care | not published | Newton, MA, United States | 12-31 |
+| [Administrative Assistant](https://midashire.com/job/1hy9nw8dmky/) | Chrysalis | $15 – $18.5 an hour | Reno, NV, United States | 12-31 |
+| [7Brew Brewista](https://midashire.com/job/0d0c13u7zgj/) | 7Crew Enterprises | not published | Pinellas Park, FL, United States | 12-31 |
+| [Insurance Loss Control Surveyor](https://midashire.com/job/19fhxv1kflp/) | Davies Risk Services | not published | Douglasville, GA, United States | 12-31 |
+| [Caregiver](https://midashire.com/job/10hnh1yeqr3/) | Companions and Homemakers | not published | Franklin, CT, United States | 12-31 |
+| [401(k) New Business System Setup Specialist - Entry Level](https://midashire.com/job/0l471g6kojk/) | Employee Fiduciary, LLC | not published | Mobile, AL, United States | 12-31 |
+| [Behavior Technician or RBT (Saturdays)](https://midashire.com/job/070pr5e6xck/) | Sunflower Development Center | not published | raynham, MA, United States | 12-31 |
+| [Behavior Technician (BT) – Entry Level](https://midashire.com/job/03rz8yn7n3n/) | Highlights Healthcare | $20 – $24 an hour | Newport, NC, United States | 12-31 |
+| [Account Manager - Lindenwood Athletics](https://midashire.com/job/1m5ypyj2twy/) | Taymar Sales U | not published | St. Charles, MO, United States | 12-31 |
+| [Shows & Events Appointment Setter](https://midashire.com/job/177rqy6ksms/) | Bath Concepts Independent Dealers | not published | Canonsburg, PA, United States | 12-31 |
+| [Direct Support Professional](https://midashire.com/job/0s5lq8hma4k/) | I.M.P.A.C.T. | not published | East China, MI, United States | 12-31 |
+| [Travel Client Experience Coordinator (remote)](https://midashire.com/job/022t596130w/) | Never Ending Travels | not published | Las Vegas, NV, United States | 12-31 |
+| [Part-Time Night Auditor](https://midashire.com/job/17zu2hl75mz/) | Pax Properties | not published | Ocala, FL, United States | 12-31 |
+| [Remote Vacation Booker](https://midashire.com/job/1p3iljlel5v/) | Never Ending Travels | not published | Orlando, FL, United States | 12-31 |
+| [Client Onboarding Specialist](https://midashire.com/job/1tfbl9nbal8/) | Nuvant Consulting Group | not published | United States | 12-31 |
+| [Life Policy Advisor](https://midashire.com/job/1i4o88dffql/) | Nuvant Consulting Group | not published | United States | 12-31 |
+| [Account Executive](https://midashire.com/job/1fxbsi84exg/) | Nuvant Consulting Group | not published | Remote, OR, United States | 12-31 |
+| [Client Account Representative](https://midashire.com/job/0q4f8tf9cfq/) | Nuvant Consulting Group | not published | Los Angeles, CA, United States | 12-31 |
+| [Shows & Event Appointment Setter](https://midashire.com/job/0jmc6d6bl2g/) | Bath Concepts Independent Dealers | not published | Monroeville, PA, United States | 12-31 |
+| [Junior Buyer/Procurement & Logistics Coordinator](https://midashire.com/job/134j6vj5cxk/) | Headworks, Inc. | not published | Houston, TX, United States | 12-31 |
+| [Therapist On-Call (PT, OT, SLP)](https://midashire.com/job/12ya3mvhf09/) | Cassia | not published | Marshall, MN, United States | 12-31 |
+| [Licensed Practical Nurse LPN 5000 Bonus](https://midashire.com/job/0b11lcalkgq/) | Cassia | not published | Boone, IA, United States | 12-31 |
+| [Customer Service Representative - March 2027 Start - Inbound Only](https://midashire.com/job/0f54auf7sjv/) | Principle Choice Solutions LLC | not published | Virginia Beach, VA, United States | 12-31 |
+| [Construction General Laborer](https://midashire.com/job/0tzrpjbfzdn/) | All Things Metal | not published | Wittmann, AZ, United States | 12-31 |
+| [Medical Aesthetician](https://midashire.com/job/0eznmr83bvp/) | Cosmetic Skin & Laser Center RegenCen | not published | Petoskey, MI, United States | 12-31 |
+| [Part-Time Maintenance Technician](https://midashire.com/job/15or0unjb07/) | Pawsperity | $22 – $25 an hour | Kansas City, MO, United States | 12-31 |
+| [Server / Waitstaff](https://midashire.com/job/0dvphnkdzfw/) | Integrated Real Estate Group | not published | Round Rock, TX, United States | 12-31 |
+| [Customer Service/Inside Sales - Entry Level Position](https://midashire.com/job/1snhiepj9wk/) | Ballymore Safety Products | $50k – $60k a year | Coatesville, PA, United States | 12-31 |
+| [Activities Assistant](https://midashire.com/job/0tbfhwwg6vo/) | Integrated Real Estate Group | not published | Garland, TX, United States | 12-31 |
+| [CNA / Certified Nursing Assistant](https://midashire.com/job/1a2nd3nbrm9/) | Integrated Real Estate Group | not published | Oklahoma City, OK, United States | 12-31 |
+| [Inside Sales Account Executive](https://midashire.com/job/1uf2893go53/) | PaceMate™ | $60.7k – $88.1k a year | Clearwater, FL, United States | 12-31 |
+| [Greeting Card Merchandiser](https://midashire.com/job/1ve9xjqffri/) | Designer Greetings | not published | Bradenton, FL, United States | 12-31 |
+| [Complex Litigation Attorney (26-014)](https://midashire.com/job/0cxj9jveouh/) | Klinedinst PC | $145k – $170k a year | Sacramento, CA, United States | 12-31 |
+| [Complex Litigation Attorney (26-013)](https://midashire.com/job/1pj6ybx31go/) | Klinedinst PC | $145k – $170k a year | Sacramento, CA, United States | 12-31 |
+| [Procurement Specialist](https://midashire.com/job/0pb74zj8r4v/) | Kurt J Lesker Company | not published | Pittsburgh, PA, United States | 12-31 |
+| [Caregiver (Palos Hills)](https://midashire.com/job/1hum6wtjmn2/) | European Service at Home, Inc | not published | Orland Park, IL, United States | 12-31 |
+| [Onsite CSR](https://midashire.com/job/0aztk0859qi/) | JGSM | not published | maitland, FL, United States | 12-31 |
+| [Caregiver](https://midashire.com/job/1uopa2dhk3v/) | European Service at Home, Inc | not published | Crystal Lake, IL, United States | 12-31 |
+| [Client Success Associate](https://midashire.com/job/0u9eyvnl3ec/) | JGSM | not published | orlando, FL, United States | 12-31 |
+| [Recovery Specialist-Part-Time Third Shift](https://midashire.com/job/1h4pzot7ixv/) | GAAMHA | not published | Athol, MA, United States | 12-31 |
+| [Junior Financial/Acquistion Analyst](https://midashire.com/job/1ibxguskise/) | Summit Federal Services, LLC | not published | Stennis Space Center, MS, United States | 12-31 |
+| [Recovery Specialist-Third Shift](https://midashire.com/job/1s1kvmnhzma/) | GAAMHA | not published | Athol, MA, United States | 12-31 |
+| [Dental Office Receptionist/Greeter](https://midashire.com/job/05t6qmbg20q/) | Comfort Dental Longmont | not published | Longmont, CO, United States | 12-31 |
+| [Paramedic](https://midashire.com/job/09qkghr029w/) | Ramp Health | not published | Elk Grove Village, IL, United States | 12-31 |
+| [Maintenance Technician Level 2](https://midashire.com/job/0l7sph2kfuz/) | WGNSTAR | not published | Chandler, AZ, United States | 12-31 |
+| [Caregiver (Polish Speaking)](https://midashire.com/job/1n5z8tc5m37/) | European Service at Home, Inc | not published | Gurnee, IL, United States | 12-31 |
+| [Caregiver (NILES LLC)](https://midashire.com/job/1hs8e7g4ns2/) | European Service at Home, Inc | not published | Hoffman Estate, IL, United States | 12-31 |
+| [Sonographer (Ultrasound Technologist)](https://midashire.com/job/1klol7w14u0/) | Life Line Screening | not published | Columbus, OH, United States | 12-31 |
+| [Junior Execution Quality Analyst](https://midashire.com/job/0w0svms2dko/) | tastytrade | $70k – $90k a year | Chicago, Illinois | 12-31 |
+| [Junior Execution Quality Analyst](https://midashire.com/job/1xsq48j4wsa/) | tastylive | $70k – $90k a year | Chicago, Illinois | 12-31 |
+| [Culinary Experience Team Member (Cook) - Brooklyn](https://midashire.com/job/1gqmztaehd9/) | Impact Kitchen | not published | Brooklyn, NY, United States | 12-31 |
+| [RN/LVN Pediatric Home Health Nurse](https://midashire.com/job/0ulymji4qvv/) | Children's Home Healthcare | not published | Colorado Springs, TX, United States | 12-31 |
+| [CDS Mail Carrier](https://midashire.com/job/17lchjpfpc1/) | TNStumpff Enterprises | not published | Ticonderoga, NY, United States | 12-31 |
+| [Mail Carrier](https://midashire.com/job/1qxs1j5jsuw/) | TNStumpff Enterprises | not published | Gloversville, NY, United States | 12-31 |
+| [Carpet & Air Duct Cleaning Technician](https://midashire.com/job/0g8vp4dk86b/) | Modernistic Cleaning & Restoration | $35k – $50k a year | Lansing, MI, United States | 12-31 |
+| [Mail Carrier - CDS](https://midashire.com/job/1s2mdig7i32/) | TNStumpff Enterprises | not published | Holbrook, AZ, United States | 12-31 |
+| [Roofer](https://midashire.com/job/0x1yw40efla/) | Baker Roofing Company | not published | Tampa, FL, United States | 12-31 |
+| [Culinary Experience Team Member](https://midashire.com/job/00wy7kelb16/) | Impact Kitchen | not published | New York, NY, United States | 12-31 |
+| [Dietary -Evergreen Knoll](https://midashire.com/job/0bw77f64v94/) | HADC Services, LLC | not published | Cloquet, MN, United States | 12-31 |
+| [Entry Level Sales (Base Pay + Benefits)](https://midashire.com/job/08wjc9y1g6x/) | Green Star Exteriors | $70k – $140k a year | Red Bank, New Jersey, Red Bank, NJ | not given |
+| [Surveillance Investigator I - Entry Level](https://midashire.com/job/0kwzycwg03h/) | Command Investigations, LLC | $20 – $25 an hour | Philadelphia, PA, United States | 12-31 |
+| [Business Development Support Specialist](https://midashire.com/job/02zy69y7mxv/) | Imperial Construction | not published | Weatherford, TX, United States | 12-31 |
+| [Entry-Level Automotive Detailer / Lot Attendant](https://midashire.com/job/0av9jr52h1p/) | Carvana | not published | Elyria, OH | 12-31 |
+| [Caregiver](https://midashire.com/job/0cye8rw5ddh/) | CareOne Senior Care | $16 – $18 an hour | Rochester Hills, MI, United States | 12-31 |
+| [HR Data Entry Administrative Assistant](https://midashire.com/job/0xa10nvkggz/) | Hays Electrical Services | not published | Houston, TX, United States | 12-31 |
+| [Structural Engineer - Entry Level - Existing Buildings](https://midashire.com/job/0s7ebak3780/) | Forma Engineering | not published | Gahanna, OH, United States | 12-31 |
+| [Home Care Caregiver](https://midashire.com/job/0xm74430yx8/) | CareOne Senior Care | $16 – $18 an hour | Birmingham, MI, United States | 12-31 |
+| [Front Desk Associate - Part-Time](https://midashire.com/job/01rm71ycdr8/) | Pratum Companies | not published | Baltimore, MD, United States | 12-31 |
+| [Entry-level Auto Technician](https://midashire.com/job/0qw62cqbo6f/) | Carvana | not published | Trenton, OH | 12-31 |
+| [Entry Level AI Engineer](https://midashire.com/job/049v74b6f31/) | Red Hawk Technologies | not published | Cincinnati, OH, United States | 12-31 |
+| [Junior Project Manager](https://midashire.com/job/1nkspb85ol6/) | Red Carrot | not published | Bethesda, MD, United States | 12-31 |
+| [Production Associate](https://midashire.com/job/074nvg7epuf/) | Tucker Door and Trim | not published | Monroe, GA, United States | 12-31 |
+| [Underwriting Specialist](https://midashire.com/job/0q6mji25h3j/) | eCapital | not published | Lenexa, KS, United States | 12-31 |
+| [Entry-Level Auto Technician (2nd Shift- Mon-Thurs)](https://midashire.com/job/1h9ium3jjs7/) | Carvana | not published | Elyria, OH | 12-31 |
+| [Companion Caregiver](https://midashire.com/job/0a56uh5f2qd/) | CareOne Senior Care | $16 – $18 an hour | Farmington Hills, MI, United States | 12-31 |
+| [Entry-Level Auto Mechanic](https://midashire.com/job/1xbjfc39md5/) | Carvana | $21 – $24 an hour | Framingham, MA | 12-31 |
+| [Home Care Professional](https://midashire.com/job/1k0tqksbztu/) | CareOne Senior Care | $17 – $19 an hour | Ann Arbor, MI, United States | 12-31 |
+| [GNC Engineer Entry Level](https://midashire.com/job/1jacd2kh6nv/) | Voyager Technologies, Inc. | not published | Pittsburgh, PA | 12-31 |
+| [IT Technical Support Analyst](https://midashire.com/job/14pyuosl9gb/) | PSA Security | $25 – $30 an hour | Westminster, CO, United States | 12-31 |
+| [Chocolatier](https://midashire.com/job/12jp3ega4k7/) | Ghirardelli Chocolate Company | not published | Tracy, CA, United States | 12-31 |
+| [Entry Level Sales Representative](https://midashire.com/job/14r4kl89ttq/) | Home Genius Exteriors | $65k – $90k a year | Glen Allen, VA, United States | 12-31 |
+| [Sign-on BONUS for driving Caregivers](https://midashire.com/job/1fs8o8vadlp/) | Companions Forever | not published | Hartford, CT, United States | 12-31 |
+| [Sign-on BONUS for PT driving Caregiver](https://midashire.com/job/1kek9ulcpp5/) | Companions Forever | not published | Shelton, CT, United States | 12-31 |
 
 ## Where the jobs come from
 
 From the employers. Every job is read from a company's own career page (Greenhouse, Lever, Ashby, Workday and ten more hiring systems), three times a day. The links open a page with the details and a button that goes straight to the employer. Pay is shown only when the employer publishes it; it is never estimated. Jobs flagged as posted by staffing agencies are left out.
 
-You can also ask Claude or ChatGPT to search the same list: [how to add it](https://midas-tools.pages.dev/jobs/assistants/). The data is available as an [API](https://midas-tools.pages.dev/) too.
+You can also ask Claude or ChatGPT to search the same list: [how to add it](https://midashire.com/jobs/assistants/). The data is available as an [API](https://midashire.com/) too.
 
 Company names belong to their owners; we are not affiliated with them.
