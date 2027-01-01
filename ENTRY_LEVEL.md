@@ -1,6 +1,6 @@
 # Entry-level jobs in the United States
 
-New in the last seven days: 1,623 open, 120 of the newest below, at most four per company. Updated 2027-01-01 02:38 UTC. [Back to remote jobs](README.md)
+New in the last seven days: 1,623 open, 120 of the newest below, at most four per company. Updated 2027-01-01 08:52 UTC. [Back to remote jobs](README.md)
 
 Search all 679,804 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
 

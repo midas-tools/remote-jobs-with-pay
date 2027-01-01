@@ -1,6 +1,6 @@
 # Remote jobs that say what they pay
 
-New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2027-01-01 02:38 UTC.
+New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2027-01-01 08:52 UTC.
 
 Search all 679,804 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
 
