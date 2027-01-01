@@ -1,10 +1,10 @@
 # Remote jobs that say what they pay
 
-New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2027-01-01 08:52 UTC.
+New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2027-01-01 17:41 UTC.
 
-Search all 679,804 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
+Search all 676,947 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
 
-- This page: remote jobs with published pay, new in the last two weeks (3,146 open, 160 of the newest below, at most four per company)
+- This page: remote jobs with published pay, new in the last two weeks (3,084 open, 160 of the newest below, at most four per company)
 - [Entry-level jobs in the United States](ENTRY_LEVEL.md), new this week
 - [Internships](INTERNSHIPS.md), new this month
 
@@ -23,6 +23,7 @@ Search all 679,804 open jobs, with filters for pay, date, place and level: **[mi
 | [Electrical Engineer (PE Required)](https://midashire.com/job/1mx69b16wzy/) | Meade | $117.1k – $145.5k a year | 12-31 |
 | [Software Engineering Manager, Insurance (Hands-On)](https://midashire.com/job/09ozegiem8v/) | NerdWallet | $160k – $294k a year | 12-31 |
 | [Salesforce Developer](https://midashire.com/job/1lhqln9m8vp/) | GeneDx | $127.9k – $179k a year | 12-31 |
+| [AI Enablement Engineer](https://midashire.com/job/1ydsuho27ys/) | Amira Learning | $200k – $240k a year | 12-31 |
 | [Senior Cyber Security Consultant, Cyber Resilience](https://midashire.com/job/0674pt3f1hg/) | TRM Labs | $140k – $228k a year | 12-31 |
 | [Software Engineer II - Java](https://midashire.com/job/0lno3tlhfky/) | MeridianLink | $84.5k – $133.4k a year | 12-31 |
 | [Security Engineering Manager](https://midashire.com/job/1y15m28brht/) | Engine | $191.3k – $225k a year | 12-31 |
@@ -60,8 +61,10 @@ Search all 679,804 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Oncology Sales Specialist - Michigan](https://midashire.com/job/1xzgq7teqrt/) | Celcuity | $185k – $215k a year | 01-01 |
 | [Account Executive, SLED Accounts](https://midashire.com/job/1jtykiil9j0/) | Veeam Software | $190.6k – $346.6k a year | 12-31 |
 | [Account Based Marketing (ABM) Specialist](https://midashire.com/job/1dum50f0jc9/) | Scribe | $75k – $110k a year | 12-31 |
+| [Sales Activation Operations & Insights Analyst](https://midashire.com/job/1jxwx72l8ax/) | Human Interest | $70k – $80k a year | 12-31 |
 | [Sales Training Specialist](https://midashire.com/job/0kgftmlbz77/) | Modern Family Law | $80k – $90k a year | 12-31 |
 | [Senior Lifecycle Marketing Manager](https://midashire.com/job/0eqksl0ivxy/) | Propel | $160k – $190k a year | 12-31 |
 | [Staff Marketing Manager (Customer Engagement)](https://midashire.com/job/0qzikcyj6a4/) | NerdWallet | $96k – $180k a year | 12-31 |
@@ -69,6 +72,7 @@ Search all 679,804 open jobs, with filters for pay, date, place and level: **[mi
 | [Enterprise Account Executive](https://midashire.com/job/1096254h4z6/) | Sift | $230k – $330k a year | 12-31 |
 | [Account Manager](https://midashire.com/job/1vskcmalone/) | Quavo | $90k – $105k a year | 12-31 |
 | [Sr. Sales Manager - Infrastructure](https://midashire.com/job/1lux4bwg92n/) | Esri | $156k – $270.4k a year | 12-31 |
+| [Select Business Unit Account Manager](https://midashire.com/job/1hr1pk662ey/) | Lumbra Risk Advisors, LLC | $60k – $65k a year | 12-31 |
 | [Founding Account Executive, Home Services & Multi-Location](https://midashire.com/job/018v24x5mus/) | Revive Media | $130k – $180k a year | 12-31 |
 | [Wholesale Counter Sales Associate](https://midashire.com/job/034382zdstf/) | Bender Management Inc | $20 – $25 an hour | 12-31 |
 | [Federal Account Executive - FedCiv](https://midashire.com/job/05reuuchqgq/) | Trace3 | $110k – $130k a year | 12-31 |
@@ -82,12 +86,12 @@ Search all 679,804 open jobs, with filters for pay, date, place and level: **[mi
 | [CMO - Chief Marketing Officer](https://midashire.com/job/1ck4hg4el7w/) | Bidgely Inc | $225k – $250k a year | 12-30 |
 | [Sr. People Partner](https://midashire.com/job/04xzqd6dl8d/) | Cision | $105k – $110k a year | 12-30 |
 | [Account Executive, Commercial - Private Equity](https://midashire.com/job/174fnc18617/) | Zscaler | $97k – $138.6k a year | 12-30 |
-| [Senior Clinical Talent Partner](https://midashire.com/job/1j7ccs40b9n/) | Abby Care | $110k – $145k a year | 12-30 |
 
 ## Customer support and success
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Director of Customer Service](https://midashire.com/job/14e73em9qbh/) | Clever Real Estate | $150k – $175k a year | 01-01 |
 | [Customer Support Representative, Tier 1](https://midashire.com/job/0jp4wz65pii/) | LineLeader | $50k – $60k a year | 12-31 |
 | [Director of Customer Success, Employer](https://midashire.com/job/0n1d63x0aki/) | Sword | $183.4k – $288.2k a year | 12-31 |
 | [Customer Support Manager](https://midashire.com/job/1m1gdlrjq3g/) | Renaissance Learning North America | $68k – $85k a year | 12-31 |
@@ -121,11 +125,11 @@ Search all 679,804 open jobs, with filters for pay, date, place and level: **[mi
 | [Registered Nurse - Boston & Surrounding Regions](https://midashire.com/job/0f3qcav6nfq/) | VITRA Health | $53 – $57 an hour | 12-31 |
 | [Medical Coding Auditor](https://midashire.com/job/1nhke3mc3x5/) | Brault | $33 – $37 an hour | 12-31 |
 | [Senior Analyst of Medical Economics, Stars & Risk Adjustment](https://midashire.com/job/1cgtlsu5h67/) | Monogram Health | $105k – $136k a year | 12-31 |
+| [Nurse Consultant (Nursing Home Surveyor) Burke, Cleveland, Gaston & surrounding](https://midashire.com/job/11eio97j84e/) | Health & Human Services | $62k – $102.4k a year | 12-31 |
 | [Medical Science Liaison/Senior Medical Science Liaison - Gynecologic Oncology (…](https://midashire.com/job/01mtaloa2fa/) | Verastem | $212k – $260k a year | 12-31 |
 | [Medical Science Liaison/Senior Medical Science Liaison - Gynecologic Oncology (…](https://midashire.com/job/1b849pkbr7n/) | Verastem | $212k – $260k a year | 12-31 |
 | [Senior Medical Science Liaison - Gynecologic Oncology (Southeast)](https://midashire.com/job/1xqglct040y/) | Verastem | $235k – $260k a year | 12-31 |
 | [Senior Medical Science Liaison - Gynecologic Oncology (West)](https://midashire.com/job/1lausf9libb/) | Verastem | $235k – $260k a year | 12-31 |
-| [Remote Licensed Therapist (LCSW, LMFT, LPCC) - California Telehealth](https://midashire.com/job/0zjfarjleee/) | Daybreak Health | $75 – $90 an hour | 12-30 |
 
 ## Finance, legal and people
 
@@ -146,8 +150,6 @@ Search all 679,804 open jobs, with filters for pay, date, place and level: **[mi
 | [Plaintiff-Side Civil Litigation Paralegal (Remote) Philippines](https://midashire.com/job/0eh9waxdrh7/) | HireHawk | $2,200 – $2,700 a month | 12-30 |
 | [Plaintiff-Side Civil Litigation Paralegal (Remote) LATAM](https://midashire.com/job/1242n3p54od/) | HireHawk | $2,200 – $2,700 a month | 12-30 |
 | [Assistant Manager, Fund Administration (Accounting)](https://midashire.com/job/0hi56fokuhs/) | Juniper Square | $110k – $125k a year | 12-30 |
-| [Financial Analyst - Gaming and Royalty Specialist](https://midashire.com/job/0tog9ir2p6m/) | Blueprint Technologies | $28 – $30 an hour | 12-30 |
-| [Senior Financial Analyst - Canada Remote](https://midashire.com/job/0mxxqzj0yrc/) | PerfectServe | $90k – $100k a year | 12-30 |
 
 ## Everything else
 
@@ -156,6 +158,8 @@ Search all 679,804 open jobs, with filters for pay, date, place and level: **[mi
 | [Senior Food Safety & Supplier Qualification Manager](https://midashire.com/job/19lgo0akuhp/) | Thrive Market | $110k – $115k a year | 01-01 |
 | [Market President, California](https://midashire.com/job/0a9j5pycjvx/) | Habitat Health | $240k – $280k a year | 12-31 |
 | [Amazon Operator (temporary/contract)](https://midashire.com/job/18rddyvmdg3/) | BiOptimizers | $80k – $100k a year | 12-31 |
+| [General Manager, Studio & Story of America](https://midashire.com/job/0t5u8ao9thv/) | Amira Learning | $230k – $265k a year | 12-31 |
+| [HUD Contract Specialist](https://midashire.com/job/03lqtcphhvp/) | Asset Living | $80k – $90k a year | 12-31 |
 | [Associate, AR](https://midashire.com/job/030qocr3spd/) | Chomps | $80k – $85k a year | 12-31 |
 | [Compliance Specialist (US Export Controls and Sanctions Compliance) - Remote USA](https://midashire.com/job/1vuuewogd2s/) | TechInsights | $107k – $119.9k a year | 12-31 |
 | [Lien Resolution Analyst III](https://midashire.com/job/11aayhvecp5/) | Synergy Settlement Services Inc | $52k – $65k a year | 12-31 |
@@ -177,6 +181,7 @@ Search all 679,804 open jobs, with filters for pay, date, place and level: **[mi
 | [Director of Account Management](https://midashire.com/job/14ffvwf8a19/) | Vynca | $140k – $150k a year | 12-31 |
 | [Senior Actuarial Analyst](https://midashire.com/job/16x4ae9k21g/) | Monogram Health | $110k – $143k a year | 12-31 |
 | [Head of Corporate FP&A](https://midashire.com/job/0hemurb3huv/) | Owner | $180k – $260k a year | 12-31 |
+| [Reimbursement Specialist Cash Control Analyst](https://midashire.com/job/06osq25155h/) | Revenue Cycle Organization | $24.6 – $37.46 an hour | 12-31 |
 | [RCM Specialist (Epic)](https://midashire.com/job/1iazah54r4c/) | Jorie AI | $26 – $32 an hour | 12-31 |
 | [Wealth Solutions - Investment Advisor](https://midashire.com/job/153k1fsduzh/) | Empower | $51.3k – $70.6k a year | 12-31 |
 | [Bilingual Publicist (LATAM)](https://midashire.com/job/16sex3wht61/) | New Frontier Immigration Law | $2,000 – $3,000 a month | 12-31 |
@@ -197,11 +202,6 @@ Search all 679,804 open jobs, with filters for pay, date, place and level: **[mi
 | [Principal Technical Enablement Manager](https://midashire.com/job/0tmdfx84l65/) | Redis | $180k – $208.7k a year | 12-30 |
 | [Real Estate Investment Analyst (Remote) LATAM](https://midashire.com/job/1eqo2jomatj/) | HireHawk | $2,500 – $3,200 a month | 12-30 |
 | [Real Estate Investment Analyst (Remote) Argentina](https://midashire.com/job/13jf6l27pds/) | HireHawk | $2,500 – $3,200 a month | 12-30 |
-| [Endpoint Specialist](https://midashire.com/job/1q07b5miczx/) | Diverge Health | $84k – $92k a year | 12-30 |
-| [Program Coordinator](https://midashire.com/job/1m9jx197jac/) | Sealing Technologies, a Parsons Company | $110k – $137k a year | 12-30 |
-| [IFP Case Worker](https://midashire.com/job/1mc903kfiz6/) | UCFS Healthcare | $50k – $53k a year | 12-30 |
-| [Organization Transformation Consultant Early Career Cohort](https://midashire.com/job/1vxbtis80gy/) | TiER1 Performance | $65k – $95k a year | 12-30 |
-| [Agency Program Coordinator](https://midashire.com/job/0rz6bhfhcz9/) | ACCRA Management Group LLC | $19.82 – $24 an hour | 12-30 |
 
 ## Where the jobs come from
 
