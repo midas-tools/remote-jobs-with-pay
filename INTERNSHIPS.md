@@ -1,18 +1,21 @@
 # Internships
 
-New in the last 30 days: 4,802 open, 120 of the newest below, at most four per company. Updated 2027-01-01 17:41 UTC. [Back to remote jobs](README.md)
+New in the last 30 days: 4,748 open, 120 of the newest below, at most four per company. Updated 2027-01-01 22:53 UTC. [Back to remote jobs](README.md)
 
-Search all 676,947 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
+Search all 678,400 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
 
 | Job | Company | Pay | Place | Posted |
 |---|---|---|---|---|
+| [Investment/Strategy Intern (Summer 2028)](https://midashire.com/job/1wcyua3d6uz/) | DESRI | not published | New York, NY | 01-01 |
+| [Drain Install Apprentice](https://midashire.com/job/0oj7zj3l1xi/) | T3 Services Group | $18 – $22 an hour | Austin, TX, United States | 01-01 |
+| [Support Trainee](https://midashire.com/job/0oo5qr9ggcl/) | Redwood Software | not published | Hyderabad, Telangana, India | 01-01 |
+| [Apprentice](https://midashire.com/job/02efyla8df6/) | Air Conditioning Innovative Solutions | not published | Allen, TX, United States | 01-01 |
 | [Part-Time Sales Position - STATEN ISLAND Costco](https://midashire.com/job/0j75v411bxr/) | Direct Demo LLC | $22 – $24 an hour | STATEN ISLAND, NY, United States | 01-01 |
 | [Part-Time Sales Position - SYRACUSE Costco](https://midashire.com/job/0gt6v849cjp/) | Direct Demo LLC | $22 – $24 an hour | Camillus, NY, United States | 01-01 |
 | [Part-Time Sales Position - New Rochelle Costco](https://midashire.com/job/0lpq5efdzk2/) | Direct Demo LLC | $22 – $24 an hour | NEW ROCHELLE, NY, United States | 01-01 |
 | [Part-Time Sales Position - YONKERS Costco](https://midashire.com/job/1koz6bmctnu/) | Direct Demo LLC | $22 – $24 an hour | YONKERS, NY, United States | 12-31 |
 | [Pool Maintenance Specialist Trainee](https://midashire.com/job/0grwo2v8nmj/) | Smart Pool Services LLC | not published | Naples, FL, United States | 12-31 |
 | [System Support Specialist Trainee](https://midashire.com/job/0n1q2cdkuax/) | Fastems Oy Ab | not published | Tampere, Pirkanmaa, Finland | 12-31 |
-| [Lab Services Specialist/ Member Support Specialist Trainee (Dallas/Fort Worth)](https://midashire.com/job/15mt8apdajj/) | One Medical | not published | Dallas, TX | 12-31 |
 | [ABA Behavior Technician, East New York Help Kids Find Their Voice](https://midashire.com/job/0rh6jo5dnyb/) | Lighthouse CH | $20 – $25 an hour | East New York, NY, United States | 12-31 |
 | [ABA Behavior Technician, Flatlands Help Kids Find Their Voice](https://midashire.com/job/0lxy2rp9it1/) | Lighthouse CH | $20 – $25 an hour | Flatlands, NY, United States | 12-31 |
 | [ABA Behavior Technician, Flatbush Help Kids Find Their Voice](https://midashire.com/job/0mdmkouh7r0/) | Lighthouse CH | $20 – $25 an hour | Flatbush, NY, United States | 12-31 |
@@ -86,10 +89,10 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [Brand Ambassador - Qui Tequila](https://midashire.com/job/1phd7spg3hp/) | QUI Tequila | $27 – $50 an hour | Phoenix, AZ, United States | 12-30 |
 | [Design Center Intern - Summer 2027](https://midashire.com/job/16phppbf2n3/) | M/I Homes | $22 – $26 an hour | Naperville, IL, United States | 12-30 |
 | [Technical Services & Development Intern](https://midashire.com/job/0zf36xw9hou/) | Hawkins Inc | $20 – $25 an hour | Roseville, MN, United States | 12-30 |
-| [310S Automotive Apprentice Mechanic - Kitchener, ON](https://midashire.com/job/1ltztljhxgc/) | Voyago | not published | Kitchener, ON, Canada | 12-30 |
 | [Home Health Aide. 42 hrs. per week](https://midashire.com/job/1tt218g1h60/) | Maximum Care | not published | Alburtis, PA, United States | 12-30 |
-| [Solutions Engineer Intern](https://midashire.com/job/094rcz87gmx/) | ReFibuy, Inc. | $20 – $40 an hour | Raleigh, NC, United States | 12-30 |
+| [310S Automotive Apprentice Mechanic - Kitchener, ON](https://midashire.com/job/1ltztljhxgc/) | Voyago | not published | Kitchener, ON, Canada | 12-30 |
 | [Home Health Aide. 10 hours per wk.](https://midashire.com/job/0ufc1xocew4/) | Maximum Care | not published | Catasauqua, PA, United States | 12-30 |
+| [Solutions Engineer Intern](https://midashire.com/job/094rcz87gmx/) | ReFibuy, Inc. | $20 – $40 an hour | Raleigh, NC, United States | 12-30 |
 | [Home Health Aide](https://midashire.com/job/0vnfvoliaa3/) | Maximum Care | not published | Perkasie, PA, United States | 12-30 |
 | [Home Health Aide.](https://midashire.com/job/04l2uwybgvq/) | Maximum Care | not published | Bethlehem, PA, United States | 12-30 |
 | [Conservatory/Horticulture Intern](https://midashire.com/job/0cjtfze1e0o/) | Lorain County Metropolitan Park District | not published | Avon, OH, United States | 12-30 |
@@ -108,7 +111,7 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [PT\_Dietary Aides](https://midashire.com/job/047u7kcldwg/) | Levante Living | not published | Brantford, ON, Canada | 12-30 |
 | [MRP Data Analyst Intern](https://midashire.com/job/07l6528j2w7/) | Astera Labs | $35 – $55 an hour | San Jose, CA | 12-30 |
 | [IT Intern \[Mansfield, OH\]](https://midashire.com/job/13eubuziekt/) | Third Street Community Clinic Inc | not published | Mansfield, OH, United States | 12-30 |
-| [Direct Support Professional (DSP)](https://midashire.com/job/0xbzet3kopw/) | Bear Creek Services | $17 – $19.5 an hour | Rochester, MN, United States | 12-30 |
+| [Direct Support Professional (DSP)](https://midashire.com/job/0xbzet3kopw/) | Bear Creek Services | $17 – $19.50 an hour | Rochester, MN, United States | 12-30 |
 | [2027 AWA Internship & Practicum: Work with Adolescents in a PHP/IOP Setting](https://midashire.com/job/0absskxl8qw/) | Adolescent Wellness Academy | not published | Davie, FL, United States | 12-30 |
 | [Engineering Intern (2027 Summer)](https://midashire.com/job/0zjyesihx2y/) | Terac | not published | San Francisco | 12-30 |
 | [Product Management Intern-Information Systems (Summer 2027)](https://midashire.com/job/0wytqxa9rpq/) | Muon Space | not published | San Jose, CA | 12-30 |
@@ -123,9 +126,6 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [(MSc/PhD) AI Research Intern, LLMs, Causal Inference & Decision Making](https://midashire.com/job/1ut4hr7dykr/) | Prosus | not published | Amsterdam | 12-30 |
 | [Full Time or Part Time Nanny Jobs for Infants in Irvine, CA Flexible Daytime…](https://midashire.com/job/1qqx7welsc2/) | Jovie of CA, WA, and MN | $20 – $22.25 an hour | Irvine, CA, United States | 12-30 |
 | [Full Time or Part Time Nanny Jobs for Infants in Huntington Beach, CA Flexibl…](https://midashire.com/job/01e9dxh4wl9/) | Jovie of CA, WA, and MN | $20 – $22.25 an hour | Huntington Beach, CA, United States | 12-30 |
-| [Full Time or Part Time Infant Nanny Jobs in Santa Monica, CA Work with Local…](https://midashire.com/job/0x23t6y3z0c/) | Jovie of CA, WA, and MN | $20 – $22.25 an hour | Santa Monica, CA, United States | 12-30 |
-| [Full Time or Part Time Infant Nanny Jobs in Redondo Beach, CA Flexible Childc…](https://midashire.com/job/13ugar94cqy/) | Jovie of CA, WA, and MN | $20 – $22.25 an hour | Redondo Beach, CA, United States | 12-30 |
-| [M&B-2026-20 Personnel Trainee](https://midashire.com/job/05csw09icmv/) | NJ Department of Environmental Protecti… | not published | Trenton, NJ, United States | 12-30 |
 
 ## Where the jobs come from
 

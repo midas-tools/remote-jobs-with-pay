@@ -1,10 +1,10 @@
 # Remote jobs that say what they pay
 
-New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2027-01-01 17:41 UTC.
+New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2027-01-01 22:53 UTC.
 
-Search all 676,947 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
+Search all 678,400 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
 
-- This page: remote jobs with published pay, new in the last two weeks (3,084 open, 160 of the newest below, at most four per company)
+- This page: remote jobs with published pay, new in the last two weeks (2,946 open, 160 of the newest below, at most four per company)
 - [Entry-level jobs in the United States](ENTRY_LEVEL.md), new this week
 - [Internships](INTERNSHIPS.md), new this month
 
@@ -12,11 +12,12 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Advisor Solutions Architect](https://midashire.com/job/07fk705ce2v/) | Savvy | $210k – $240k a year | 01-01 |
 | [Support Engineer (Hybrid)](https://midashire.com/job/0lrhymk9uut/) | Physicians Insurance A Mutual Company | $93k – $139.3k a year | 01-01 |
 | [Senior Design Engineer](https://midashire.com/job/0upsic652pq/) | Givebutter | $160k – $168k a year | 12-31 |
 | [Data Analyst – Palantir Foundry - Must be government clearance eligible](https://midashire.com/job/1ncjy5ghe1w/) | Navaide | $78k – $145k a year | 12-31 |
 | [Solutions Architect (Post-Sales)](https://midashire.com/job/1c1d8zrd0lr/) | REMARCABLE INC | $135k – $165k a year | 12-31 |
-| [Infrastructure Software Engineer, Fleet Automation](https://midashire.com/job/1reau9cigip/) | Dropbox | $163.2k – $248.4k a year | 12-31 |
+| [Infrastructure Software Engineer, Fleet Automation](https://midashire.com/job/1reau9cigip/) | Dropbox | $168k – $255.6k a year | 12-31 |
 | [SAP Integration Architect](https://midashire.com/job/03y8uzj1z1j/) | Tessera Labs | $150k – $210k a year | 12-31 |
 | [Product Manager, Developer Tools](https://midashire.com/job/1j8firv0f6k/) | Lumin Digital | $157k – $177k a year | 12-31 |
 | [VP Data Science](https://midashire.com/job/0cbnh7c4dwp/) | Monogram Health | $230.8k – $300k a year | 12-31 |
@@ -44,7 +45,6 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [Specialist Supervisor - DATA CENTER TURKEY TX](https://midashire.com/job/0nsouw8hx42/) | Albireo Energy | $125k – $150k a year | 12-30 |
 | [Field Clinical Engineer - East](https://midashire.com/job/009ndr1ct5w/) | EBR Systems, Inc. | $130k – $180k a year | 12-30 |
 | [Power Systems Engineer II/III](https://midashire.com/job/0cj9hlt7z14/) | Revamp Engineering | $108.1k – $152.4k a year | 12-30 |
-| [Senior Infrastructure and Security Engineer](https://midashire.com/job/1i5osnm23qb/) | SoLo Funds | $75k – $190k a year | 12-30 |
 
 ## Product and design
 
@@ -61,11 +61,12 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Director, Strategic Growth](https://midashire.com/job/0zmki4zlora/) | Savvy | $300k – $350k a year | 01-01 |
 | [Oncology Sales Specialist - Michigan](https://midashire.com/job/1xzgq7teqrt/) | Celcuity | $185k – $215k a year | 01-01 |
 | [Account Executive, SLED Accounts](https://midashire.com/job/1jtykiil9j0/) | Veeam Software | $190.6k – $346.6k a year | 12-31 |
+| [Account Executive, Mid-Market](https://midashire.com/job/099mdawcdmx/) | Restaurant365 | $100k – $120k a year | 12-31 |
 | [Account Based Marketing (ABM) Specialist](https://midashire.com/job/1dum50f0jc9/) | Scribe | $75k – $110k a year | 12-31 |
 | [Sales Activation Operations & Insights Analyst](https://midashire.com/job/1jxwx72l8ax/) | Human Interest | $70k – $80k a year | 12-31 |
-| [Sales Training Specialist](https://midashire.com/job/0kgftmlbz77/) | Modern Family Law | $80k – $90k a year | 12-31 |
 | [Senior Lifecycle Marketing Manager](https://midashire.com/job/0eqksl0ivxy/) | Propel | $160k – $190k a year | 12-31 |
 | [Staff Marketing Manager (Customer Engagement)](https://midashire.com/job/0qzikcyj6a4/) | NerdWallet | $96k – $180k a year | 12-31 |
 | [Sr. Account Manager - AEC (Key Accounts)](https://midashire.com/job/1latns7fk89/) | Esri | $114.4k – $218.4k a year | 12-31 |
@@ -78,6 +79,7 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [Federal Account Executive - FedCiv](https://midashire.com/job/05reuuchqgq/) | Trace3 | $110k – $130k a year | 12-31 |
 | [Sr. Financial Analyst, US Sales](https://midashire.com/job/1lpmngq912m/) | Nordic Naturals | $97k – $106k a year | 12-31 |
 | [Strategic Sales Associate](https://midashire.com/job/0vb04yc3ln8/) | Vynca | $70k – $80k a year | 12-31 |
+| [Sales Training Specialist](https://midashire.com/job/0xwm1kzfen0/) | Modern Family Law | $78k – $88k a year | 12-31 |
 | [Account Manager SMB-Business Sales (Field Sales / Home Office)](https://midashire.com/job/0yst2tschxc/) | Verizon | $37k – $64k a year | 12-31 |
 | [Partner Operations Manager](https://midashire.com/job/0nug4pzi7dv/) | Jiko | $140k – $160k a year | 12-31 |
 | [Enterprise Account Executive](https://midashire.com/job/1c59v1kaq9q/) | PatientIQ | $130k – $150k a year | 12-30 |
@@ -85,7 +87,6 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [Account Manager - SaaS](https://midashire.com/job/1d3xykq7i8z/) | IntelliShift | $90k – $105k a year | 12-30 |
 | [CMO - Chief Marketing Officer](https://midashire.com/job/1ck4hg4el7w/) | Bidgely Inc | $225k – $250k a year | 12-30 |
 | [Sr. People Partner](https://midashire.com/job/04xzqd6dl8d/) | Cision | $105k – $110k a year | 12-30 |
-| [Account Executive, Commercial - Private Equity](https://midashire.com/job/174fnc18617/) | Zscaler | $97k – $138.6k a year | 12-30 |
 
 ## Customer support and success
 
@@ -99,7 +100,7 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [Senior Customer Success Manager - Federal Civilian Agency](https://midashire.com/job/1lu02wt0raf/) | Rise8 | $148.7k – $185.9k a year | 12-31 |
 | [Client Success Manager](https://midashire.com/job/0a1a5zk40c2/) | Second Nature | $60k – $65k a year | 12-31 |
 | [Customer Service Representative (CSR) - Remote](https://midashire.com/job/0k6b7able5w/) | MPF Federal | $15 – $18 an hour | 12-31 |
-| [Medical Customer Service Representative \[Weekends\]](https://midashire.com/job/088zgny8hwb/) | Guideway Care | $15 – $16.3 an hour | 12-31 |
+| [Medical Customer Service Representative \[Weekends\]](https://midashire.com/job/088zgny8hwb/) | Guideway Care | $15 – $16.30 an hour | 12-31 |
 | [Billing Subject Matter Expert- Support](https://midashire.com/job/01t8mxrauuv/) | Elation Health | $60k – $70k a year | 12-30 |
 
 ## Health care
@@ -112,7 +113,7 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [Bilingual/Spanish Speaking Medical Assistant](https://midashire.com/job/0xysz35lgjt/) | Cadence Health | $22 – $26 an hour | 12-31 |
 | [Medical Director](https://midashire.com/job/13p1hvmb55l/) | JumpstartMD, Inc | $75 – $90 an hour | 12-31 |
 | [NBC-HWC Health Coach](https://midashire.com/job/1ui6fz667r4/) | Cadence Health | $22 – $26 an hour | 12-31 |
-| [Outpatient Medicaid Eligibility Representative](https://midashire.com/job/0vfxm3e9wyy/) | Revenue Group | $13.5 – $14.5 an hour | 12-31 |
+| [Outpatient Medicaid Eligibility Representative](https://midashire.com/job/0vfxm3e9wyy/) | Revenue Group | $13.50 – $14.50 an hour | 12-31 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - New York](https://midashire.com/job/0sydycu7dh1/) | Talkiatry | $180k – $215k a year | 12-31 |
 | [Remote Psychiatrist (MD/DO) - California](https://midashire.com/job/1bv3f0xbsbz/) | Talkiatry | $325k – $375k a year | 12-31 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - California](https://midashire.com/job/1reecj4625l/) | Talkiatry | $180k – $215k a year | 12-31 |
@@ -125,6 +126,7 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [Registered Nurse - Boston & Surrounding Regions](https://midashire.com/job/0f3qcav6nfq/) | VITRA Health | $53 – $57 an hour | 12-31 |
 | [Medical Coding Auditor](https://midashire.com/job/1nhke3mc3x5/) | Brault | $33 – $37 an hour | 12-31 |
 | [Senior Analyst of Medical Economics, Stars & Risk Adjustment](https://midashire.com/job/1cgtlsu5h67/) | Monogram Health | $105k – $136k a year | 12-31 |
+| [Strategic Operations Leader- Healthcare](https://midashire.com/job/0386g9j0jug/) | Merative | $136.9k – $205.3k a year | 12-31 |
 | [Nurse Consultant (Nursing Home Surveyor) Burke, Cleveland, Gaston & surrounding](https://midashire.com/job/11eio97j84e/) | Health & Human Services | $62k – $102.4k a year | 12-31 |
 | [Medical Science Liaison/Senior Medical Science Liaison - Gynecologic Oncology (…](https://midashire.com/job/01mtaloa2fa/) | Verastem | $212k – $260k a year | 12-31 |
 | [Medical Science Liaison/Senior Medical Science Liaison - Gynecologic Oncology (…](https://midashire.com/job/1b849pkbr7n/) | Verastem | $212k – $260k a year | 12-31 |
@@ -147,14 +149,15 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [Accounting Manager](https://midashire.com/job/1wrd5n75kxk/) | Veyra | $135k – $150k a year | 12-30 |
 | [Senior Associate, Fund Administration (Accounting)](https://midashire.com/job/0dufdv42i0p/) | Juniper Square | $80k – $100k a year | 12-30 |
 | [Principal Corporate Counsel](https://midashire.com/job/1fy8x7nhdmu/) | Netlify | $226k – $306k a year | 12-30 |
-| [Plaintiff-Side Civil Litigation Paralegal (Remote) Philippines](https://midashire.com/job/0eh9waxdrh7/) | HireHawk | $2,200 – $2,700 a month | 12-30 |
-| [Plaintiff-Side Civil Litigation Paralegal (Remote) LATAM](https://midashire.com/job/1242n3p54od/) | HireHawk | $2,200 – $2,700 a month | 12-30 |
 | [Assistant Manager, Fund Administration (Accounting)](https://midashire.com/job/0hi56fokuhs/) | Juniper Square | $110k – $125k a year | 12-30 |
 
 ## Everything else
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Client Transition Specialist](https://midashire.com/job/1kd2ncaifxp/) | Savvy | $80k – $90k a year | 01-01 |
+| [Client Service Manager](https://midashire.com/job/1cswl134ej8/) | Savvy | $80k – $90k a year | 01-01 |
+| [Field Enablement Specialist Housing](https://midashire.com/job/1dejwyzjwsd/) | EliseAI | $70k – $110k a year | 01-01 |
 | [Senior Food Safety & Supplier Qualification Manager](https://midashire.com/job/19lgo0akuhp/) | Thrive Market | $110k – $115k a year | 01-01 |
 | [Market President, California](https://midashire.com/job/0a9j5pycjvx/) | Habitat Health | $240k – $280k a year | 12-31 |
 | [Amazon Operator (temporary/contract)](https://midashire.com/job/18rddyvmdg3/) | BiOptimizers | $80k – $100k a year | 12-31 |
@@ -181,7 +184,7 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [Director of Account Management](https://midashire.com/job/14ffvwf8a19/) | Vynca | $140k – $150k a year | 12-31 |
 | [Senior Actuarial Analyst](https://midashire.com/job/16x4ae9k21g/) | Monogram Health | $110k – $143k a year | 12-31 |
 | [Head of Corporate FP&A](https://midashire.com/job/0hemurb3huv/) | Owner | $180k – $260k a year | 12-31 |
-| [Reimbursement Specialist Cash Control Analyst](https://midashire.com/job/06osq25155h/) | Revenue Cycle Organization | $24.6 – $37.46 an hour | 12-31 |
+| [Reimbursement Specialist Cash Control Analyst](https://midashire.com/job/06osq25155h/) | Revenue Cycle Organization | $24.60 – $37.46 an hour | 12-31 |
 | [RCM Specialist (Epic)](https://midashire.com/job/1iazah54r4c/) | Jorie AI | $26 – $32 an hour | 12-31 |
 | [Wealth Solutions - Investment Advisor](https://midashire.com/job/153k1fsduzh/) | Empower | $51.3k – $70.6k a year | 12-31 |
 | [Bilingual Publicist (LATAM)](https://midashire.com/job/16sex3wht61/) | New Frontier Immigration Law | $2,000 – $3,000 a month | 12-31 |
@@ -199,9 +202,6 @@ Search all 676,947 open jobs, with filters for pay, date, place and level: **[mi
 | [Director of Housing Acquisition + Unit Readiness](https://midashire.com/job/0du3vr6ek2t/) | Anthos Home | $100k – $125k a year | 12-30 |
 | [Service Center Associate](https://midashire.com/job/0vti1omh72a/) | FNIC | $50k – $75k a year | 12-30 |
 | [Utilization Review Specialist](https://midashire.com/job/1ak560538zf/) | Northpoint Recovery Holdings, LLC | $30 – $35 an hour | 12-30 |
-| [Principal Technical Enablement Manager](https://midashire.com/job/0tmdfx84l65/) | Redis | $180k – $208.7k a year | 12-30 |
-| [Real Estate Investment Analyst (Remote) LATAM](https://midashire.com/job/1eqo2jomatj/) | HireHawk | $2,500 – $3,200 a month | 12-30 |
-| [Real Estate Investment Analyst (Remote) Argentina](https://midashire.com/job/13jf6l27pds/) | HireHawk | $2,500 – $3,200 a month | 12-30 |
 
 ## Where the jobs come from
 
