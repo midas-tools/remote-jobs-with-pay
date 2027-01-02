@@ -1,15 +1,32 @@
 # Entry-level jobs in the United States
 
-New in the last seven days: 1,650 open, 120 of the newest below, at most four per company. Updated 2027-01-01 22:53 UTC. [Back to remote jobs](README.md)
+New in the last seven days: 1,923 open, 120 of the newest below, at most four per company. Updated 2027-01-02 08:26 UTC. [Back to remote jobs](README.md)
 
-Search all 678,400 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
+Search all 930,803 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
 
 | Job | Company | Pay | Place | Posted |
 |---|---|---|---|---|
+| [Bilingual Spanish ELA & Math Tutor Tutor Bilingüe](https://midashire.com/job/001g0dqhunx/) | PRACTICE | $27 – $30 an hour | Queens, NY, United States | 01-02 |
+| [Bilingual Biology Tutor Tutor Bilingüe](https://midashire.com/job/1gplvgw2orv/) | PRACTICE | $27 – $30 an hour | Brooklyn, NY, United States | 01-02 |
+| [Front End Entry Level](https://midashire.com/job/1pj76hk14qi/) | Albertsons Companies | not published | Midland, TX, United States | 01-01 |
+| [Police Officer (Entry)](https://midashire.com/job/1ybh9up5fsu/) | Leawood | $67.5k – $112.3k a year | Leawood, KS, United States | 01-01 |
+| [Reservations Agent - AT&T Hotel and Conference Center](https://midashire.com/job/0hq2pu4an1p/) | AT&T Hotel & Conference Center | not published | Austin, TX, United States | 01-01 |
+| [Remote Vacation Booker- Part Time](https://midashire.com/job/1xypmppd86d/) | Never Ending Travels | not published | Phoneix, AZ, United States | 01-01 |
+| [Remote Travel Advisor](https://midashire.com/job/113tiq1csio/) | Never Ending Travels | not published | Atlanta, GA, United States | 01-01 |
+| [Entry-Level Behavior Technician – Paid Training](https://midashire.com/job/0lg0p0um9re/) | Cortica - Neurodevelopmental | $23.62 – $31.69 an hour | Woburn, MA | 01-01 |
+| [Entry Level Play Based Behavior Therapist](https://midashire.com/job/18fax8lfs3k/) | Cortica - Neurodevelopmental | $20.87 – $28 an hour | North Hollywood, California | 01-01 |
+| [Entry Level Behavioral Specialist (Paid Training)](https://midashire.com/job/1n8f10tief5/) | Cortica - Neurodevelopmental | $20.87 – $28 an hour | Glendale, CA | 01-01 |
+| [Entry Level Behavior Therapist (Paid Training)](https://midashire.com/job/1st7zgtc5na/) | Cortica - Neurodevelopmental | $21.82 – $29.27 an hour | Laguna Beach, California | 01-01 |
 | [Now Hiring Caregivers, Make a Difference](https://midashire.com/job/13rkyk7gdpf/) | Cardinal Senior Care LLC | not published | San Antonio, TX, United States | 01-01 |
 | [Entry Level Sales Rep - St Louis](https://midashire.com/job/0y9wqrrkugl/) | SpartanX LLC | $100k – $125k a year | St Louis | 01-01 |
 | [Entry Level Sales Rep - Dover](https://midashire.com/job/18afbqx59c1/) | SpartanX LLC | $100k – $125k a year | Dover | 01-01 |
 | [Entry Level Sales Rep - Columbus](https://midashire.com/job/0rjk0bk8hmq/) | SpartanX LLC | $100k – $125k a year | Columbus | 01-01 |
+| [Nurse Residency - New Grad RN](https://midashire.com/job/00r8xjvipi9/) | Mayo Clinic | not published | Rochester, MN, United States | 01-01 |
+| [Entry Level Manufacturing Maintenance Specialist (Pit Crew) - (Dallas/Richardso…](https://midashire.com/job/1ta9ik4ev21/) | Texas Instruments | not published | Richardson, TX, United States | 01-01 |
+| [Entry Level Manufacturing Maintenance Specialist (Pit Crew) - (Sherman, TX)](https://midashire.com/job/0xibsevgjt3/) | Texas Instruments | not published | Sherman, TX, United States | 01-01 |
+| [Entry Level Manufacturing Maintenance Specialist (Pit Crew) - (Lehi, UT)](https://midashire.com/job/0hkrky0bnu5/) | Texas Instruments | not published | Lehi, UT, United States | 01-01 |
+| [Entry Level Equipment Technician (Dallas/Richardson, TX)](https://midashire.com/job/0dkeqbk34ey/) | Texas Instruments | not published | Dallas, TX, United States | 01-01 |
+| [Junior to Intermediate Structural Engineer](https://midashire.com/job/0ymwevfi9cj/) | Hazen and Sawyer | not published | Calgary, AB, CA | 01-01 |
 | [Certified Nurse Aide (CNA) - PRN Home Health](https://midashire.com/job/1uaeqak2g03/) | Centric Home Health and Hospice | not published | Dallas, TX, United States | 01-01 |
 | [Home Health Physical Therapist (PT) - Thousand Oaks](https://midashire.com/job/1jae87613wb/) | CVHCare | not published | Thousand Oaks, CA, United States | 01-01 |
 | [Professional Cleaning Technician $20–$23 Per Job Hour + Amazing Benefits!](https://midashire.com/job/0zlrvsq9i2t/) | Earthwise Cleaning Company, LLC | not published | Cornelia, GA, United States | 01-01 |
@@ -94,6 +111,7 @@ Search all 678,400 open jobs, with filters for pay, date, place and level: **[mi
 | [CNA / Certified Nursing Assistant](https://midashire.com/job/1a2nd3nbrm9/) | Integrated Real Estate Group | not published | Oklahoma City, OK, United States | 12-31 |
 | [Inside Sales Account Executive](https://midashire.com/job/1uf2893go53/) | PaceMate™ | $60.7k – $88.1k a year | Clearwater, FL, United States | 12-31 |
 | [Greeting Card Merchandiser](https://midashire.com/job/1ve9xjqffri/) | Designer Greetings | not published | Bradenton, FL, United States | 12-31 |
+| [Nursing Graduate](https://midashire.com/job/1jh8plpcbji/) | Parkview Health | not published | Fort Wayne, IN, United States | 12-31 |
 | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://midashire.com/job/0ojicvk8669/) | Carvana | not published | Winder, GA | 12-31 |
 | [Complex Litigation Attorney (26-014)](https://midashire.com/job/0cxj9jveouh/) | Klinedinst PC | $145k – $170k a year | Sacramento, CA, United States | 12-31 |
 | [Complex Litigation Attorney (26-013)](https://midashire.com/job/1pj6ybx31go/) | Klinedinst PC | $145k – $170k a year | Sacramento, CA, United States | 12-31 |
@@ -108,24 +126,6 @@ Search all 678,400 open jobs, with filters for pay, date, place and level: **[mi
 | [Junior Financial/Acquistion Analyst](https://midashire.com/job/1ibxguskise/) | Summit Federal Services, LLC | not published | Stennis Space Center, MS, United States | 12-31 |
 | [Dental Office Receptionist/Greeter](https://midashire.com/job/05t6qmbg20q/) | Comfort Dental Longmont | not published | Longmont, CO, United States | 12-31 |
 | [Paramedic](https://midashire.com/job/09qkghr029w/) | Ramp Health | not published | Elk Grove Village, IL, United States | 12-31 |
-| [Entry-Level Automotive Detailer / Lot Attendant (2nd shift)](https://midashire.com/job/1o877yo7nx9/) | Carvana | not published | Elyria, OH | 12-31 |
-| [Maintenance Technician Level 2](https://midashire.com/job/0l7sph2kfuz/) | WGNSTAR | not published | Chandler, AZ, United States | 12-31 |
-| [Caregiver (Polish Speaking)](https://midashire.com/job/1n5z8tc5m37/) | European Service at Home, Inc | not published | Gurnee, IL, United States | 12-31 |
-| [Caregiver (NILES LLC)](https://midashire.com/job/1hs8e7g4ns2/) | European Service at Home, Inc | not published | Hoffman Estate, IL, United States | 12-31 |
-| [Sonographer (Ultrasound Technologist)](https://midashire.com/job/1klol7w14u0/) | Life Line Screening | not published | Columbus, OH, United States | 12-31 |
-| [Junior Execution Quality Analyst](https://midashire.com/job/0w0svms2dko/) | tastytrade | $70k – $90k a year | Chicago, Illinois | 12-31 |
-| [Junior Execution Quality Analyst](https://midashire.com/job/1xsq48j4wsa/) | tastylive | $70k – $90k a year | Chicago, Illinois | 12-31 |
-| [Culinary Experience Team Member (Cook) - Brooklyn](https://midashire.com/job/1gqmztaehd9/) | Impact Kitchen | not published | Brooklyn, NY, United States | 12-31 |
-| [CDS Mail Carrier](https://midashire.com/job/17lchjpfpc1/) | TNStumpff Enterprises | not published | Ticonderoga, NY, United States | 12-31 |
-| [Mail Carrier](https://midashire.com/job/1qxs1j5jsuw/) | TNStumpff Enterprises | not published | Gloversville, NY, United States | 12-31 |
-| [RN/LVN Pediatric Home Health Nurse](https://midashire.com/job/0ulymji4qvv/) | Children's Home Healthcare | not published | Colorado Springs, TX, United States | 12-31 |
-| [Carpet & Air Duct Cleaning Technician](https://midashire.com/job/0g8vp4dk86b/) | Modernistic Cleaning & Restoration | $35k – $50k a year | Lansing, MI, United States | 12-31 |
-| [Mail Carrier - CDS](https://midashire.com/job/1s2mdig7i32/) | TNStumpff Enterprises | not published | Holbrook, AZ, United States | 12-31 |
-| [Roofer](https://midashire.com/job/0x1yw40efla/) | Baker Roofing Company | not published | Tampa, FL, United States | 12-31 |
-| [Culinary Experience Team Member](https://midashire.com/job/00wy7kelb16/) | Impact Kitchen | not published | New York, NY, United States | 12-31 |
-| [Dietary -Evergreen Knoll](https://midashire.com/job/0bw77f64v94/) | HADC Services, LLC | not published | Cloquet, MN, United States | 12-31 |
-| [Entry Level Sales (Base Pay + Benefits)](https://midashire.com/job/08wjc9y1g6x/) | Green Star Exteriors | $70k – $140k a year | Red Bank, New Jersey, Red Bank, NJ | not given |
-| [Surveillance Investigator I - Entry Level](https://midashire.com/job/0kwzycwg03h/) | Command Investigations, LLC | $20 – $25 an hour | Philadelphia, PA, United States | 12-31 |
 
 ## Where the jobs come from
 
