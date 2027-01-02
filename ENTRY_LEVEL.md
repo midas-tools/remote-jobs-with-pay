@@ -1,14 +1,14 @@
 # Entry-level jobs in the United States
 
-New in the last seven days: 1,923 open, 120 of the newest below, at most four per company. Updated 2027-01-02 08:26 UTC. [Back to remote jobs](README.md)
+New in the last seven days: 1,924 open, 120 of the newest below, at most four per company. Updated 2027-01-02 16:33 UTC. [Back to remote jobs](README.md)
 
-Search all 930,803 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
+Search all 945,393 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
 
 | Job | Company | Pay | Place | Posted |
 |---|---|---|---|---|
+| [Front End Entry Level](https://midashire.com/job/0rof91vkyg4/) | Albertsons Companies | not published | Southlake, TX, United States | 01-02 |
 | [Bilingual Spanish ELA & Math Tutor Tutor Bilingüe](https://midashire.com/job/001g0dqhunx/) | PRACTICE | $27 – $30 an hour | Queens, NY, United States | 01-02 |
 | [Bilingual Biology Tutor Tutor Bilingüe](https://midashire.com/job/1gplvgw2orv/) | PRACTICE | $27 – $30 an hour | Brooklyn, NY, United States | 01-02 |
-| [Front End Entry Level](https://midashire.com/job/1pj76hk14qi/) | Albertsons Companies | not published | Midland, TX, United States | 01-01 |
 | [Police Officer (Entry)](https://midashire.com/job/1ybh9up5fsu/) | Leawood | $67.5k – $112.3k a year | Leawood, KS, United States | 01-01 |
 | [Reservations Agent - AT&T Hotel and Conference Center](https://midashire.com/job/0hq2pu4an1p/) | AT&T Hotel & Conference Center | not published | Austin, TX, United States | 01-01 |
 | [Remote Vacation Booker- Part Time](https://midashire.com/job/1xypmppd86d/) | Never Ending Travels | not published | Phoneix, AZ, United States | 01-01 |
@@ -44,8 +44,8 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 | [Recovery Coach Entry-Level Mental Health Aide](https://midashire.com/job/0xv2gzxhz07/) | Crestwood Behavioral Health | not published | Sacramento, California, United States | 12-31 |
 | [Business Development Associate - Bilingual in Vietnamese](https://midashire.com/job/0mg2uq8b104/) | Universal Processing | not published | Arcadia, CA, United States | 12-31 |
 | [Business Development Associate - Bilingual in Chinese](https://midashire.com/job/1z063732maj/) | Universal Processing | not published | Plano, TX, United States | 12-31 |
-| [Line Cook/Prep Cook](https://midashire.com/job/120v6inhbv2/) | Salted | $19 – $22 an hour | San Diego, CA, United States | 12-31 |
 | [Merchandiser](https://midashire.com/job/1hxo2a89lia/) | Watkins Distributing | not published | Pocatello, ID, United States | 12-31 |
+| [Line Cook/Prep Cook](https://midashire.com/job/120v6inhbv2/) | Salted | $19 – $22 an hour | San Diego, CA, United States | 12-31 |
 | [Day Services Caregiver](https://midashire.com/job/067wtrcfk87/) | Chrysalis | not published | Layton, UT, United States | 12-31 |
 | [Direct Support Professional (DSP)](https://midashire.com/job/03hdzxs7qhs/) | Achieving True Self | not published | Whitehall, PA, United States | 12-31 |
 | [Budtender Part-Time](https://midashire.com/job/0jqa4le3dy3/) | Vireo Health | not published | Moorhead, MN, United States | 12-31 |
@@ -59,12 +59,12 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 | [Advanced Practice Provider](https://midashire.com/job/0m2zzum748q/) | PainPoint Health | $100k – $120k a year | Little Rock, AR, United States | 12-31 |
 | [Door to Door Entry Level Sales (Hourly + Bonus)](https://midashire.com/job/0gr5z6eje9m/) | Renewal by Andersen of Boise | $20 an hour | Meridian, ID, United States | 12-31 |
 | [Certified Occupational Therapy Assistant](https://midashire.com/job/0tsy2ax7xs2/) | Varco Hospice, LLC | not published | Grand Prairie, TX, United States | 12-31 |
-| [Scheduler/ Staffing Coordinator](https://midashire.com/job/03ng0t6lgge/) | Cassia | not published | Johnston, IA, United States | 12-31 |
 | [Automotive Valet](https://midashire.com/job/0lt9i8f8t6r/) | DARCARS Automotive Group | not published | College Park, MD, United States | 12-31 |
+| [Scheduler/ Staffing Coordinator](https://midashire.com/job/03ng0t6lgge/) | Cassia | not published | Johnston, IA, United States | 12-31 |
 | [Car Sales Representative](https://midashire.com/job/0me3ma5l09p/) | DARCARS Automotive Group | not published | Frederick, MD, United States | 12-31 |
 | [Junior Programmer](https://midashire.com/job/0p5ltgkaair/) | CU\*Answers | $45k – $55k a year | Grand Rapids, MI, United States | 12-31 |
-| [Therapeutic Activity Coordinator](https://midashire.com/job/0n6h2as8h37/) | Cassia | $20.59 – $24.95 an hour | Hopkins, MN, United States | 12-31 |
 | [Daylight Latrobe Part Time -Direct Support Professional (DSP)](https://midashire.com/job/17snu05j8v2/) | Achieving True Self | not published | Latrobe, PA, United States | 12-31 |
+| [Therapeutic Activity Coordinator](https://midashire.com/job/0n6h2as8h37/) | Cassia | $20.59 – $24.95 an hour | Hopkins, MN, United States | 12-31 |
 | [Shipping Clerk: LMI](https://midashire.com/job/18yjqj8aa2u/) | Ludlum Measurement, Inc (VPI Technology… | not published | Sweetwater, TX, United States | 12-31 |
 | [ABA Behavioral Health Technician (BHT)](https://midashire.com/job/1t55ofn7gxw/) | Achieving True Self | not published | Finleyville, PA, United States | 12-31 |
 | [Entry Level Diesel Mechanic/Technician (2243)](https://midashire.com/job/09efqyc2nva/) | Kooner Fleet Management Solutions | $20 – $25 an hour | Tucson, AZ, United States | 12-31 |
@@ -83,8 +83,8 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 | [Caregiver](https://midashire.com/job/10hnh1yeqr3/) | Companions and Homemakers | not published | Franklin, CT, United States | 12-31 |
 | [401(k) New Business System Setup Specialist - Entry Level](https://midashire.com/job/0l471g6kojk/) | Employee Fiduciary, LLC | not published | Mobile, AL, United States | 12-31 |
 | [Behavior Technician or RBT (Saturdays)](https://midashire.com/job/070pr5e6xck/) | Sunflower Development Center | not published | raynham, MA, United States | 12-31 |
-| [Behavior Technician (BT) – Entry Level](https://midashire.com/job/03rz8yn7n3n/) | Highlights Healthcare | $20 – $24 an hour | Newport, NC, United States | 12-31 |
 | [DCS Direct Care Specialist- Night Shift](https://midashire.com/job/02xqfpokyw2/) | State of OK JD McCarty Center | not published | Norman, OK, United States | 12-31 |
+| [Behavior Technician (BT) – Entry Level](https://midashire.com/job/03rz8yn7n3n/) | Highlights Healthcare | $20 – $24 an hour | Newport, NC, United States | 12-31 |
 | [Entry Level Accounts Payable Clerk](https://midashire.com/job/0g2k5y2147p/) | Farwest Sports Inc | $23 – $27 an hour | Fife, WA, United States | 12-31 |
 | [Account Manager - Lindenwood Athletics](https://midashire.com/job/1m5ypyj2twy/) | Taymar Sales U | not published | St. Charles, MO, United States | 12-31 |
 | [Shows & Events Appointment Setter](https://midashire.com/job/177rqy6ksms/) | Bath Concepts Independent Dealers | not published | Canonsburg, PA, United States | 12-31 |
@@ -101,8 +101,8 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 | [Junior Buyer/Procurement & Logistics Coordinator](https://midashire.com/job/134j6vj5cxk/) | Headworks, Inc. | not published | Houston, TX, United States | 12-31 |
 | [Therapist On-Call (PT, OT, SLP)](https://midashire.com/job/12ya3mvhf09/) | Cassia | not published | Marshall, MN, United States | 12-31 |
 | [Licensed Practical Nurse LPN 5000 Bonus](https://midashire.com/job/0b11lcalkgq/) | Cassia | not published | Boone, IA, United States | 12-31 |
-| [Construction General Laborer](https://midashire.com/job/0tzrpjbfzdn/) | All Things Metal | not published | Wittmann, AZ, United States | 12-31 |
 | [Customer Service Representative - March 2027 Start - Inbound Only](https://midashire.com/job/0f54auf7sjv/) | Principle Choice Solutions LLC | not published | Virginia Beach, VA, United States | 12-31 |
+| [Construction General Laborer](https://midashire.com/job/0tzrpjbfzdn/) | All Things Metal | not published | Wittmann, AZ, United States | 12-31 |
 | [Medical Aesthetician](https://midashire.com/job/0eznmr83bvp/) | Cosmetic Skin & Laser Center RegenCen | not published | Petoskey, MI, United States | 12-31 |
 | [Part-Time Maintenance Technician](https://midashire.com/job/15or0unjb07/) | Pawsperity | $22 – $25 an hour | Kansas City, MO, United States | 12-31 |
 | [Server / Waitstaff](https://midashire.com/job/0dvphnkdzfw/) | Integrated Real Estate Group | not published | Round Rock, TX, United States | 12-31 |
@@ -122,8 +122,8 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 | [Caregiver](https://midashire.com/job/1uopa2dhk3v/) | European Service at Home, Inc | not published | Crystal Lake, IL, United States | 12-31 |
 | [Client Success Associate](https://midashire.com/job/0u9eyvnl3ec/) | JGSM | not published | orlando, FL, United States | 12-31 |
 | [Recovery Specialist-Part-Time Third Shift](https://midashire.com/job/1h4pzot7ixv/) | GAAMHA | not published | Athol, MA, United States | 12-31 |
-| [Recovery Specialist-Third Shift](https://midashire.com/job/1s1kvmnhzma/) | GAAMHA | not published | Athol, MA, United States | 12-31 |
 | [Junior Financial/Acquistion Analyst](https://midashire.com/job/1ibxguskise/) | Summit Federal Services, LLC | not published | Stennis Space Center, MS, United States | 12-31 |
+| [Recovery Specialist-Third Shift](https://midashire.com/job/1s1kvmnhzma/) | GAAMHA | not published | Athol, MA, United States | 12-31 |
 | [Dental Office Receptionist/Greeter](https://midashire.com/job/05t6qmbg20q/) | Comfort Dental Longmont | not published | Longmont, CO, United States | 12-31 |
 | [Paramedic](https://midashire.com/job/09qkghr029w/) | Ramp Health | not published | Elk Grove Village, IL, United States | 12-31 |
 

@@ -1,11 +1,17 @@
 # Internships
 
-New in the last 30 days: 6,815 open, 120 of the newest below, at most four per company. Updated 2027-01-02 08:26 UTC. [Back to remote jobs](README.md)
+New in the last 30 days: 6,833 open, 120 of the newest below, at most four per company. Updated 2027-01-02 16:33 UTC. [Back to remote jobs](README.md)
 
-Search all 930,803 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
+Search all 945,393 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
 
 | Job | Company | Pay | Place | Posted |
 |---|---|---|---|---|
+| [Finance Intern](https://midashire.com/job/166moprbeeq/) | Fuse Energy | not published | London, England, United Kingdom | 01-02 |
+| [Operations Intern](https://midashire.com/job/1eqgo6395ko/) | Fuse Energy | not published | London, England, United Kingdom | 01-02 |
+| [Manufacturing Engineering Intern](https://midashire.com/job/1uey3306j23/) | Relling | not published | San Francisco | 01-02 |
+| [Full Time Sales Representative](https://midashire.com/job/00xsos28f1h/) | The Acquisition Group | not published | Abbotsford, BC, Canada | 01-02 |
+| [Sales Representative (Burnaby, BC) TELUS Communications](https://midashire.com/job/1odx9ftclyu/) | The Acquisition Group | not published | Burnaby, BC, Canada | 01-02 |
+| [Intern](https://midashire.com/job/0f2xwuii6gv/) | Doji | not published | New York City | 01-02 |
 | [Intern, Credentialing Program Admin](https://midashire.com/job/093z4pugeyo/) | ASTM International | $20 an hour | US | 01-02 |
 | [Intern, Commercial Operations (Sales Support,](https://midashire.com/job/1k0ln40lutx/) | ASTM International | $20 an hour | US | 01-02 |
 | [Automotive Salesperson](https://midashire.com/job/03wbxtggsvd/) | Wise Auto Group | $3,000 – $10k a month | Vacaville, CA, United States | 01-02 |
@@ -22,7 +28,7 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 | [Support Trainee](https://midashire.com/job/0oo5qr9ggcl/) | Redwood Software | not published | Hyderabad, Telangana, India | 01-01 |
 | [Apprentice](https://midashire.com/job/02efyla8df6/) | Air Conditioning Innovative Solutions | not published | Allen, TX, United States | 01-01 |
 | [Intern Graduate - MSRF- Temporary](https://midashire.com/job/0br9gimi530/) | Mayo Clinic | not published | Rochester, MN, United States | 01-01 |
-| [Internship 2026 for Business Relations Activation, Strategic Communications - G…](https://midashire.com/job/1v1molk9ss3/) | PETRONAS Internship | not published | Wilayah Persekutuan Kuala Lumpur, Malay… | 01-01 |
+| [Internship 2026 for Business Relations Activation, Strategic Communications - G…](https://midashire.com/job/1v1molk9ss3/) | PETRONAS | not published | Wilayah Persekutuan Kuala Lumpur, Malay… | 01-01 |
 | [Bus Driver Trainee Program - Transportation Central](https://midashire.com/job/1nvznoy070k/) | Cherry Creek | not published | CO, United States | 01-01 |
 | [Future Apprenticeship Opportunities](https://midashire.com/job/07poc1pf2h3/) | JD Service Now | not published | Durham, NC, United States | 01-01 |
 | [Intern - Sourcing & Supply Chain](https://midashire.com/job/1bvefc50kes/) | MAS Holdings | not published | Sri Lanka | 01-01 |
@@ -45,11 +51,11 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 | [Human Resources Apprentice](https://midashire.com/job/0zrotpxm3i7/) | Marriott | not published | Mumbai, Maharashtra, India | 01-01 |
 | [2027 IT Engineer Technical Intern (May & August hires)](https://midashire.com/job/1rt5d9370b5/) | Church | not published | Riverton, UT, United States | 01-01 |
 | [2027 UX Design Technical Intern (May & August hires)](https://midashire.com/job/08fud5k0uz6/) | Church | not published | Riverton, UT, United States | 01-01 |
-| [Internship 2027 for Stakeholder Relations, Group Strategic Relations & Communic…](https://midashire.com/job/0xnzgt00spq/) | PETRONAS Internship | not published | Wilayah Persekutuan Kuala Lumpur, Malay… | 01-01 |
-| [Internship 2027 for Facilities Engineering, Development, PETRONAS Carigali Sdn.…](https://midashire.com/job/0cikzleerd0/) | PETRONAS Internship | not published | Wilayah Persekutuan Kuala Lumpur, Malay… | 01-01 |
+| [Internship 2027 for Stakeholder Relations, Group Strategic Relations & Communic…](https://midashire.com/job/0xnzgt00spq/) | PETRONAS | not published | Wilayah Persekutuan Kuala Lumpur, Malay… | 01-01 |
+| [Internship 2027 for Facilities Engineering, Development, PETRONAS Carigali Sdn.…](https://midashire.com/job/0cikzleerd0/) | PETRONAS | not published | Wilayah Persekutuan Kuala Lumpur, Malay… | 01-01 |
 | [Part-Time Sales Position - STATEN ISLAND Costco](https://midashire.com/job/0j75v411bxr/) | Direct Demo LLC | $22 – $24 an hour | STATEN ISLAND, NY, United States | 01-01 |
 | [Part-Time Sales Position - SYRACUSE Costco](https://midashire.com/job/0gt6v849cjp/) | Direct Demo LLC | $22 – $24 an hour | Camillus, NY, United States | 01-01 |
-| [Internship 2027 for Maintenance, PETRONAS Chemicals Fertiliser Kedah Sdn. Bhd.,…](https://midashire.com/job/1r0fbw3dtbs/) | PETRONAS Internship | not published | Kedah, Malaysia | 01-01 |
+| [Internship 2027 for Maintenance, PETRONAS Chemicals Fertiliser Kedah Sdn. Bhd.,…](https://midashire.com/job/1r0fbw3dtbs/) | PETRONAS | not published | Kedah, Malaysia | 01-01 |
 | [Part-Time Sales Position - New Rochelle Costco](https://midashire.com/job/0lpq5efdzk2/) | Direct Demo LLC | $22 – $24 an hour | NEW ROCHELLE, NY, United States | 01-01 |
 | [Apprentice / Radiologic Imaging / PRN](https://midashire.com/job/0crn3gzjp3e/) | Catawba | not published | NC, United States | 01-01 |
 | [Electrical and Instrument Engineer Intern](https://midashire.com/job/0skxpw51pto/) | Hargrove and Associates, Inc | not published | Baton Rouge, LA | 01-01 |
@@ -120,12 +126,6 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 | [Ausbildung zum Bäcker (m/w/d) oder Verkäufer (m/w/d)](https://midashire.com/job/1s4x0124is9/) | Stadtbäckerei Westerhorstmann GmbH & Co… | not published | Düsseldorf, Nordrhein-Westfalen, Deutsc… | 12-31 |
 | [Chartered Accountant (SAICA) Trainee](https://midashire.com/job/0u6ckcti50k/) | TFG | not published | Western Cape, South Africa | 12-31 |
 | [1606-30101-COOP Trainee](https://midashire.com/job/0i188fu5ere/) | SSCL | not published | Ha'il, Northern Region, Saudi Arabia | 12-31 |
-| [FNDP-00000-COOP Trainee, Finance](https://midashire.com/job/0iolbuu6dt5/) | SSCL | not published | Jeddah, Western Region, Saudi Arabia | 12-31 |
-| [Intern](https://midashire.com/job/0jtoj11l0cl/) | Emerson | not published | PUNE, MAHARASHTRA, India | 12-31 |
-| [Sales & Marketing Intern at The Plaza Doha, LXR Hotels & Resorts](https://midashire.com/job/1pq3dkn97vd/) | Hilton | not published | Doha, Qatar | 12-31 |
-| [Citco Vilnius Internship Program Winter 2027 - Accounting Department](https://midashire.com/job/0c1qh4a040u/) | The Citco Group Limited | not published | Vilniaus Apskritis, Lithuania | 12-31 |
-| [Finance & Administration Intern](https://midashire.com/job/09v6ido4ugb/) | Chora Group | not published | Milan, Metropolitan City of Milan, Italy | 12-31 |
-| [F&B Trainee - La Festa Phu Quoc, Curio Collection by Hilton](https://midashire.com/job/1royewvj4gy/) | Hilton | not published | Phu Quoc, An Giang, Viet Nam | 12-31 |
 
 ## Where the jobs come from
 

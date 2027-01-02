@@ -1,10 +1,10 @@
 # Remote jobs that say what they pay
 
-New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2027-01-02 08:26 UTC.
+New remote jobs with published pay in US dollars, straight from employers' own career pages. Updated three times a day, last on 2027-01-02 16:33 UTC.
 
-Search all 930,803 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
+Search all 945,393 open jobs, with filters for pay, date, place and level: **[midashire.com/jobs](https://midashire.com/jobs/)**
 
-- This page: remote jobs with published pay, new in the last two weeks (2,855 open, 160 of the newest below, at most four per company)
+- This page: remote jobs with published pay, new in the last two weeks (2,853 open, 160 of the newest below, at most four per company)
 - [Entry-level jobs in the United States](ENTRY_LEVEL.md), new this week
 - [Internships](INTERNSHIPS.md), new this month
 
@@ -59,9 +59,9 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
-| [Senior Business Development Representative](https://midashire.com/job/0iuczkubxyd/) | Savvy | $90k – $120k a year | 01-02 |
+| [Strategic Growth Manager (Account Executive)](https://midashire.com/job/1rm57kh0ovi/) | Savvy | $200k – $285k a year | 01-02 |
+| [Regional Recruiter, Business Development](https://midashire.com/job/19jov522zzx/) | EPC Eneric Petroleum Corp. | $80k – $90k a year | 01-02 |
 | [VP, Sales](https://midashire.com/job/0uic1xijv8g/) | Checkmate | $100k – $250k a year | 01-01 |
-| [Director, Strategic Growth](https://midashire.com/job/0zmki4zlora/) | Savvy | $300k – $350k a year | 01-01 |
 | [Oncology Sales Specialist - Michigan](https://midashire.com/job/1xzgq7teqrt/) | Celcuity | $185k – $215k a year | 01-01 |
 | [Marketing Manager, Lending & Credit Cards](https://midashire.com/job/1e804q1berv/) | Municipal Credit Union | $106.3k – $165k a year | 12-31 |
 | [Senior Channel Sales Representative - Sensing Solutions - Columbus, OH](https://midashire.com/job/0oiqnk80i2o/) | Honeywell | $173k – $215.5k a year | 12-31 |
@@ -147,20 +147,24 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 | [Payroll and Benefits Administrator](https://midashire.com/job/0n69anmepe9/) | Homesura INC | $28.64 – $33.65 an hour | 12-31 |
 | [Controller, Techncial Accounting](https://midashire.com/job/1mke7x55kam/) | DuckDuckGo | $214.8k a year | 12-31 |
 | [Senior Paralegal (Immigration)](https://midashire.com/job/1vlo98fix7n/) | Moaddel Law Firm Apc | $25 – $38 an hour | 12-31 |
-| [Associate General Counsel (United States)](https://midashire.com/job/18y5emeklxa/) | Karat | $175k – $247.5k a year | 12-30 |
 
 ## Everything else
 
 | Job | Company | Pay | Posted |
 |---|---|---|---|
+| [Supply Chain Administrator Contractor](https://midashire.com/job/01hp8pu6vap/) | AscendArc | $35 – $45 an hour | 01-02 |
+| [Strategy & Operations Manager - Brokerage](https://midashire.com/job/116sh851p6s/) | Savvy | $117k – $131k a year | 01-02 |
+| [Senior Client Associate (West Coast)](https://midashire.com/job/199pjns4nyi/) | Savvy | $70k – $75k a year | 01-02 |
 | [Senior Client Associate](https://midashire.com/job/1chugcq82c8/) | Savvy | $70k – $80k a year | 01-02 |
-| [Principal Wealth Advisor](https://midashire.com/job/1gdud3h3z2y/) | Savvy | $200k – $1000k a year | 01-02 |
 | [AVL Foreman](https://midashire.com/job/0iufuj0a1jc/) | Summit Integrated Systems | $80k – $95k a year | 01-02 |
 | [Board Certified Behavior Analyst (BCBA) Tuition Reimbursement Offered](https://midashire.com/job/1vtwmx3ir3r/) | ABT ABA | $90k – $110k a year | 01-01 |
 | [Board Certified Behavior Analyst (BCBA) - Relocation](https://midashire.com/job/1xy07y1j25c/) | ABT ABA | $90k – $110k a year | 01-01 |
 | [Board Certified Behavior Analyst (BCBA)](https://midashire.com/job/1engt8x4f1s/) | ABT ABA | $90k – $110k a year | 01-01 |
 | [Utilization Review Specialist](https://midashire.com/job/0c89vsc4gr2/) | Northpoint Recovery Holdings, LLC | $30 – $35 an hour | 01-01 |
 | [Field Enablement Specialist Housing](https://midashire.com/job/1dejwyzjwsd/) | EliseAI | $70k – $110k a year | 01-01 |
+| [Certified Nursing Assistant Nursing Assistant Personal Care Aide](https://midashire.com/job/1bixpk79h8q/) | Caremed - Appomattox & Charlotte County | $13.75 – $16.50 an hour | 01-01 |
+| [Personal Care Aide Nursing Assistant Certified Nursing Assistant](https://midashire.com/job/16lglvygapv/) | Caremed - Amelia & Buckingham County | $13.75 – $16.50 an hour | 01-01 |
+| [Personal Care Aide Certified Nursing Assistant Nursing Assistant](https://midashire.com/job/1ubtb1khzh7/) | Caremed - Chesterfield - Henrico - Rich… | $13.75 – $16.50 an hour | 01-01 |
 | [1915(i) Care Manager (Remote - NC)](https://midashire.com/job/1w7lx8qkug5/) | Vaya Partners | $50k – $65k a year | 01-01 |
 | [1915(i) Care Manager](https://midashire.com/job/0in4a526ycx/) | Vaya Partners | $50k – $65k a year | 01-01 |
 | [Construction (Modular) Project Manager (Remote)](https://midashire.com/job/12oaee77im8/) | Mcgrath Rentcorp | $73k – $134.1k a year | 01-01 |
@@ -180,7 +184,6 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 | [RCM Associate, Denials](https://midashire.com/job/0o9tnp2e8ra/) | Deaa6ad2 D184 436b B69e 17f761da1d94 | $23.56 – $27.64 an hour | 12-31 |
 | [Automation Tester (Remote Opportunity)](https://midashire.com/job/03ymk3xdymf/) | Mind Computing | $95k – $105k a year | 12-31 |
 | [Loan Servicing Specialist - Remote](https://midashire.com/job/0e9s8pbcb07/) | Knock | $57k – $70k a year | 12-31 |
-| [Business Intelligence Analyst](https://midashire.com/job/0e9smku67ry/) | onX | $130k – $164k a year | 12-31 |
 | [Director of Business Intelligence](https://midashire.com/job/1ftnh3f6qag/) | onX | $165k – $206k a year | 12-31 |
 | [Travel Technician - $5000 New Hire Bonus - Relocation Available](https://midashire.com/job/0iw1g6o6xje/) | WM | $30 – $35 an hour | 12-31 |
 | [Senior Program Manager - CHARGER Program](https://midashire.com/job/17hpgt1bxn0/) | Interstate Renewable Energy Co | $70k – $85k a year | 12-31 |
@@ -199,9 +202,6 @@ Search all 930,803 open jobs, with filters for pay, date, place and level: **[mi
 | [RCM Specialist (Epic)](https://midashire.com/job/1iazah54r4c/) | Jorie AI | $26 – $32 an hour | 12-31 |
 | [Wealth Solutions - Investment Advisor](https://midashire.com/job/153k1fsduzh/) | Empower | $51.3k – $70.6k a year | 12-31 |
 | [Bilingual Publicist (LATAM)](https://midashire.com/job/16sex3wht61/) | New Frontier Immigration Law | $2,000 – $3,000 a month | 12-31 |
-| [Escrow Analyst](https://midashire.com/job/0vpwbjwa01f/) | Carrington | $22 – $26 an hour | 12-30 |
-| [Escrow Administrator, I](https://midashire.com/job/1m5g6mwamq6/) | Carrington | $19 – $22 an hour | 12-30 |
-| [Escrow Specialist II](https://midashire.com/job/0xr8rsu86ii/) | Carrington | $20 – $23.50 an hour | 12-30 |
 
 ## Where the jobs come from
 
